@@ -57,7 +57,7 @@ Groups:   Y [31]
 
 **Creating visualization**  
 `p <- ggplot(ndf, aes(x = Y, y = n))+
-   geom_line(color = 'lightblue', size = 0.8) +
+   geom_line(color = 'lightblue', size = 0.7) +
   labs(title = 'Распределение статей (hits) по годам', x = "Год", y = "Кол-во, шт.") +
   geom_label(data = ndf[which.min(ndf$n),], aes(label = sprintf('min = %s', min(ndf$n)), hjust = -0.1)) + 
   geom_label(data = ndf[which.max(ndf$n),], aes(label = sprintf('max = %s', max(ndf$n)), vjust=-0.2)) +
@@ -66,4 +66,7 @@ Groups:   Y [31]
   scale_y_continuous(limits = c(0,400), breaks = seq(0,400,100))
 p`
 
+![HitsByYears_plot](https://github.com/oamolotkova/Soc_Visualization/assets/130778612/d22b8c9d-5532-48bc-88fe-cc3ab626df7e)
+
+# Yandex DataLens
 
