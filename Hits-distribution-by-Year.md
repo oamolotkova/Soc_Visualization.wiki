@@ -1,6 +1,6 @@
 Select file: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Sociology%20-%20Reduced/YearC.clu
 
-# For R
+# R
 
 **R code below:**  
 Installing packages  
