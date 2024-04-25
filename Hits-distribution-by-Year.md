@@ -70,3 +70,8 @@ p`
 
 # Yandex DataLens
 
+The same plot in Yandex DataLens looks quite similar and is interactive:  
+
+![2024-04-25_13-10-31](https://github.com/oamolotkova/Soc_Visualization/assets/130778612/468bbd28-1081-4d7c-ace6-f32c7b3b919c)
+
+
