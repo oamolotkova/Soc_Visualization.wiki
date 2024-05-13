@@ -145,6 +145,7 @@ Frequency distribution of cluster values:
 **I don't understand why. Maybe the size of the partition is wrong?**
 
 All in all, I transpose (`Network - 2-Mode network - Transpose 2-mode`) the network with shrunk Yanitski and save it as WArns(YANITSKI_O) here:  
+https://github.com/oamolotkova/Soc_Visualization/blob/main/WArns(YANITSKI_O).net  
 
 ````
 Info on 2-Mode Network 2. Transpose of N1 [2-Mode] (11405)
