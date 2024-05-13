@@ -1,14 +1,14 @@
-Selecting file `WAr.net` with works and authors (hits)
+Selecting file `WAr.net` with works (hits) and authors:  
 (https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Sociology%20-%20Reduced/WAr.net)  
 
-Getting rid of multiple lines in Pajek:
+Getting rid of multiple lines in Pajek:  
 `Create new network – Transform - Remove - Multiple Lines - Single line`   
 
 
-Saving file as WArn.net here:
+Saving file as WArn.net here:  
+https://github.com/oamolotkova/Soc_Visualization/blob/main/WArn.net
 
-
-Checking most productive authors:
+Checking most productive authors:  
 `Network – Create Vector – Centrality – Degree – Input – 10`
 
 ````
@@ -29,9 +29,9 @@ Highest values:
 ````
 
 
-Shrinking authors:
-Transposing network WArn.net: `Network - 2-Mode Network - Transpose 2-Mode` 
-Checking info on WArn.net:   
+Shrinking authors:  
+Transposing network WArn.net: `Network - 2-Mode Network - Transpose 2-Mode`   
+Checking info on WArn.net:    
 
 ```` 
 Info on 2-Mode Network 7. Transpose of N6 [2-Mode] (11405)
@@ -53,15 +53,16 @@ Average Degree = 1.62314774
 ````
 Saving file as AWrn.net here:  
 
-Creating empty cluster: `Cluster - Create empty Cluster`  
+Creating empty cluster:  
+`Cluster - Create empty Cluster`  
 
-Finding problematic authors:
+Finding problematic authors:  
 ````
 15	-- YANITSKI_O
 434	-- YANITSKY_O
-````
-`Cluster - Make partition [dimension - number of authors -- 5131]  `
-`Partition --  Binarize partition [1-*]:`
+````  
+`Cluster - Make partition [dimension - number of authors -- 5131]  `  
+`Partition --  Binarize partition [1-*]:`  
 
 ````
 2. Binarized C1 [1-*] (5131)
@@ -80,19 +81,16 @@ Frequency distribution of cluster values:
        Sum      5131  100.0000
 ````
 
-`Create Constant partition (6274)   `
+`Create Constant partition (6274)`   
 
-`Choose partition from Cluster - as 1st`
-`Choose Constant - as 2nd ` 
+`Choose partition from Cluster - as 1st`  
+`Choose Constant - as 2nd `     
 
-`Choose partition from Cluster - as 1st`
-`Choose Constant - as 2nd  `
-
-`Partitions - Fuse partitions`
-`Partition - Binarize partition (1)`
-`Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] `
+`Partitions - Fuse partitions`  
+`Partition - Binarize partition (1)`  
+`Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] `  
  
-The result of shrinking:
+The result of shrinking:  
 ````
 6. Shrinking C5 [0] (11405)
 ==============================================================================
@@ -108,15 +106,16 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     11405  100.0000
 ````  
+** It is strange, that the number of nodes didn't change (11405)**
 
+### THE PROBLEM STARTS HERE  
 
+repeat with all authors      
+`2088	-- PODVOISK_D`       
+`2487	-- PODVOYSK_D`     
 
-repeat with all authors    
-`2088	-- PODVOISK_D`     
-`2487	-- PODVOYSK_D`   
-
-`Cluster - Make partition [dimension - number of authors -- 5130]  `
-`Partition --  Binarize partition [1-*]:  
+`Cluster - Make partition [dimension - number of authors -- 5130]  `  
+`Partition --  Binarize partition [1-*]:    
 
 8. Binarized C7 [1-*] (5130)
 ==============================================================================
@@ -134,19 +133,18 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum      5130  100.0000
 ````  
-`Create Constant partition (6274)   `  
+`Create Constant partition (6274)   `    
 
-Choose partition from Cluster Binarized - as 1st
-Choose Constant - as 2nd
-
-`Partitions - Fuse partitions`
-`Partition - Binarize partition (1)`
-`Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] `
+`Choose partition from Cluster Binarized - as 1st`  
+`Choose Constant - as 2nd`  
+`Partitions - Fuse partitions`  
+`Partition - Binarize partition (1)`  
+`Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] `  
 **!!! Network cannot be shrunk!!!**
 
 **I don't understand why. Maybe the size of the partition is wrong?**
 
-All in all, I transpose (Network - 2-Mode network - Transpose 2-mode) the network with shrinked Yanitski and save it as WArns(YANITSKI_O) here:
+All in all, I transpose (`Network - 2-Mode network - Transpose 2-mode`) the network with shrunk Yanitski and save it as WArns(YANITSKI_O) here:  
 
 ````
 Info on 2-Mode Network 2. Transpose of N1 [2-Mode] (11405)
@@ -165,9 +163,7 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=6274, Cols=5131
 Density [2-Mode] = 0.00028753
 Average Degree = 1.62314774
-````
-**The size of the network didn't change. I don't understand why.**
-
+````  
 So, 10 most productive authors still are the following:
 
 ```` 
