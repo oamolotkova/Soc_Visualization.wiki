@@ -62,6 +62,12 @@ Finding problematic authors:
 ````
 15	-- YANITSKI_O
 434	-- YANITSKY_O
+
+2003	-- DOBRYAKO_M
+1985	-- SERGEEVN_D  
+
+422	-- RADAEV_V
+1984	-- VALEREVI_R
 ````  
 `Cluster - Make partition [dimension - number of authors -- 5131]  `  
 `Partition --  Binarize partition [1-*]:`  
