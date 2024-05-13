@@ -32,7 +32,7 @@ Highest values:
 ## Shrinking authors:  
 Transposing network WArn.net:  
 `Network - 2-Mode Network - Transpose 2-Mode`   
-Checking info on WArn.net:    
+Checking info:    
 
 ```` 
 Info on 2-Mode Network 7. Transpose of N6 [2-Mode] (11405)
