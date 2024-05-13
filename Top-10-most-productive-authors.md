@@ -29,8 +29,9 @@ Highest values:
 ````
 
 
-Shrinking authors:  
-Transposing network WArn.net: `Network - 2-Mode Network - Transpose 2-Mode`   
+## Shrinking authors:  
+Transposing network WArn.net:  
+`Network - 2-Mode Network - Transpose 2-Mode`   
 Checking info on WArn.net:    
 
 ```` 
@@ -82,10 +83,8 @@ Frequency distribution of cluster values:
 ````
 
 `Create Constant partition (6274)`   
-
 `Choose partition from Cluster - as 1st`  
 `Choose Constant - as 2nd `     
-
 `Partitions - Fuse partitions`  
 `Partition - Binarize partition (1)`  
 `Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] `  
@@ -106,7 +105,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum     11405  100.0000
 ````  
-** It is strange, that the number of nodes didn't change (11405)**
+**It is strange, that the number of nodes didn't change (11405)**
 
 ### THE PROBLEM STARTS HERE  
 
