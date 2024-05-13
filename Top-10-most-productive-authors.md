@@ -53,6 +53,7 @@ Density [2-Mode] = 0.00028753
 Average Degree = 1.62314774
 ````
 Saving file as AWrn.net here:  
+https://github.com/oamolotkova/Soc_Visualization/blob/main/AWrn.net
 
 Creating empty cluster:  
 `Cluster - Create empty Cluster`  
