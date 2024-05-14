@@ -186,5 +186,6 @@ Rank    Vertex                       Value   Id
          8      7320                     24.0000   TIKHONOV_N
          9      6777                     24.0000   GORSHKOV_M
         10      7291                     22.0000   NARBUT_N
-````   
+````     
 
+Code with the visualization is here: https://github.com/oamolotkova/Soc_Visualization/blob/main/Top-10_authors_R.Rmd
