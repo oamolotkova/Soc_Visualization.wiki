@@ -69,6 +69,10 @@ Finding problematic authors:
 422	-- RADAEV_V
 1984	-- VALEREVI_R
 ````  
+
+`Cluster - View/Edit Cluster - Add new vertex (15) - Add new vertex (434)`  
+
+
 `Cluster - Make partition [dimension - number of authors -- 5131]  `  
 `Partition --  Binarize partition [1-*]:`  
 
@@ -111,8 +115,31 @@ Frequency distribution of cluster values:
          0     11405  100.0000     11405  100.0000 ILYINSKY_I
  ----------------------------------------------------------------
        Sum     11405  100.0000
-````  
-**It is strange, that the number of nodes didn't change (11405)**
+````   
+In order to check the results of the first shrinking i've transposed the shrunk network (I won't use it later).  
+
+ `Network - 2-Mode Network - Transpose 2-Mode`  
+
+```` 
+Info on 2-Mode Network 4. Transpose of N3 [2-Mode] (11405)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 11405
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                  9256              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=6274, Cols=5131
+Density [2-Mode] = 0.00028753
+Average Degree = 1.62314774
+````
+
+**It is strange, that the number of authors didn't change (5131)**
 
 ### THE PROBLEM STARTS HERE  
 
@@ -120,16 +147,23 @@ repeat with all authors
 `2088	-- PODVOISK_D`       
 `2487	-- PODVOYSK_D`     
 
-`Cluster - Make partition [dimension - number of authors -- 5130]  `  
-`Partition --  Binarize partition [1-*]:    
+Creating empty cluster:  
+`Cluster - Create empty Cluster`  
 
+`Cluster - View/Edit Cluster - Add new vertex (2088) - Add new vertex (2487)`   
+
+`Cluster - Make partition [dimension - number of authors -- 5130]  `   
+
+ 
+`Partition --  Binarize partition [1-*]:    
+  
+````
 8. Binarized C7 [1-*] (5130)
 ==============================================================================
 Dimension: 5130
 The lowest value:  0
 The highest value: 1
 
-````
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
