@@ -1,5 +1,5 @@
-Selecting file `WAr.net` with works (hits) and authors:  
-(https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Sociology%20-%20Reduced/WAr.net)  
+Selecting file `WAr.net` with works (hits) and authors from:  
+(https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Sociology%20-%20Reduced)  
 
 Getting rid of multiple lines in Pajek:  
 `Create new network – Transform - Remove - Multiple Lines - Single line`   
