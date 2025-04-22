@@ -139,4 +139,32 @@ Density [2-Mode] = 0.00026504
 Average Degree = 1.68059236
 ````  
 
-Saved as WArn.net:
+Saved as WArn.net: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+
+
+# WArns
+
+```` 
+Network - 2-Mode Network - Transpose 2-Mode 
+```` 
+
+
+```` 
+8489 YANITSKY_O
+7665 YANITSKI_O
+```` 
+
+In transposed 
+
+```` 
+292 YANITSKY_O  
+561 YANITSKI_O
+3955 YANITZKY_O
+```` 
+
+Creating empty cluster  
+
+```` 
+Cluster - View/Edit Cluster - Add new vertex (8489) - Add new vertex (7665)
+```` 
+
