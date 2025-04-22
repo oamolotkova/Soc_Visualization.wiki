@@ -26,9 +26,9 @@ Average Degree = 1.39643426
 **The number of authors in hits:**  
 
 ````
-Open WA.net
-Info: Rows=116553, Cols=56651
-Make constant partition with the 2nd number (dimension = 56651) (constant = 1)
+Open WA.net and check Info (Rows=116553, Cols=56651) in order to make constant partition with the 2nd number  
+
+Partition - Create Constant Partition (dimension = 56651) (constant = 1)
 Open DC.clu as 1st partition; Constant partition as 2nd partition
 Partitions - Fuse partitions
 Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)
@@ -40,6 +40,27 @@ Partitions - Max
 Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)
 Save as WAr
 ````
+
+````
+==============================================================================
+Info on 2-Mode Network 3. Extracting N2 according to C8 [1-*] (12830)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12830
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 11485              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                704              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7104, Cols=5726
+Density [2-Mode] = 0.00028234
+Average Degree = 1.79033515
+````
+We have 5726 authors before shrinking  
 
 **Top-20 of the most productive authors:**  
 
