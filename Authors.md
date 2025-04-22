@@ -23,21 +23,23 @@ Average Degree = 1.39643426
 
 # WAr  
 
-**The number of authors in hits:**
+**The number of authors in hits:**  
 
-`Open WA.net  `
-`Info: Rows=116553, Cols=56651`
-`Make constant partition with the 2nd number (dimension = 56651) (constant = 1)`
-`Open DC.clu as 1st partition; Constant partition as 2nd partition`
-`Partitions - Fuse partitions`
-`Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)`
-`Network - 2-mode networks - Partition into 2 modes`
-`Partition - Binarise partition (1)`
-`Network - Create Partition - Degree - Input`
-`Input Degree Partition of N2 (63755) as 1st partition; Binarized C5 [1] (63755) as 2nd partition`
-`Partitions - Max`
-`Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)`
-`Save as WAr`
+````
+Open WA.net
+Info: Rows=116553, Cols=56651
+Make constant partition with the 2nd number (dimension = 56651) (constant = 1)
+Open DC.clu as 1st partition; Constant partition as 2nd partition
+Partitions - Fuse partitions
+Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)
+Network - 2-mode networks - Partition into 2 modes
+Partition - Binarise partition (1)
+Network - Create Partition - Degree - Input
+Input Degree Partition of N2 (63755) as 1st partition; Binarized C5 [1] (63755) as 2nd partition
+Partitions - Max
+Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters (1-*)
+Save as WAr
+````
 
 **Top-20 of the most productive authors:**  
 
