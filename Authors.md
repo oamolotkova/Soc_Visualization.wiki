@@ -109,5 +109,34 @@ Standard deviation:                       2.1817
 ````
 
 
-Saved to disk as WAR.net: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+Saved to disk as WAR.net: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
+# WArn
+
+First, we should remove multiple lines. We should remove multiple lines just to SINGLE LINES (saved as WArn.net).  
+
+````
+Network - Create New Network - Transform - Remove - Multiple Lines - Single Line  
+````
+
+````
+==============================================================================
+Info on 2-Mode Network 4. Simplification (Single Line) of N3 (12830)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12830
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7104, Cols=5726
+Density [2-Mode] = 0.00026504
+Average Degree = 1.68059236
+````  
+
+Saved as WArn.net:
