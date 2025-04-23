@@ -174,9 +174,6 @@ Finding problematic authors in transposed network:
 292 YANITSKY_O  
 561 YANITSKI_O
 3955 YANITZKY_O
-
-3473 SERGEEVN_D
-1555 DOBRYAKO_M
 ```` 
 
 Creating empty cluster  
@@ -345,3 +342,10 @@ Number of multiple lines                  0              0
 Density [2-Mode] = 0.00026522
 Average Degree = 1.68111648
 ```` 
+
+With Dobryako  
+
+````
+3472 SERGEEVN_D
+1554 DOBRYAKO_M
+````  
