@@ -346,6 +346,6 @@ Average Degree = 1.68111648
 With Dobryako  
 
 ````
-3472 SERGEEVN_D
+3471 SERGEEVN_D
 1554 DOBRYAKO_M
 ````  
