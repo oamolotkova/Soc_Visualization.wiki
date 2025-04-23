@@ -244,7 +244,6 @@ Frequency distribution of cluster values:
 
 ````
 Partition - Binarize partition (1)
-Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] 
 ````  
 
 
@@ -266,6 +265,9 @@ Frequency distribution of cluster values:
        Sum     12830  100.0000
 ````  
 
+````
+Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] 
+````
 
 
 The result of shrinking:  
@@ -323,3 +325,23 @@ With Radaev
 3471 VALEREVI_R
 10 RADAEV_V
 ````  
+
+```` 
+==============================================================================
+Info on 2-Mode Network 8. Shrinking N7 according to C30 [1,0] (12826)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12826
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=5722, Cols=7104
+Density [2-Mode] = 0.00026522
+Average Degree = 1.68111648
+```` 
