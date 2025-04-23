@@ -349,3 +349,60 @@ With Dobryako
 3471 SERGEEVN_D
 1554 DOBRYAKO_M
 ````  
+ 
+````
+==============================================================================
+Info on 2-Mode Network 9. Shrinking N8 according to C36 [1,0] (12825)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12825
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=5721, Cols=7104
+Density [2-Mode] = 0.00026527
+Average Degree = 1.68124756
+````  
+
+
+Transpose network  
+
+```` 
+Network - 2-Mode Network - Transpose 2-Mode 
+````   
+
+````
+==============================================================================
+Info on 2-Mode Network 10. Transpose of N9 [2-Mode] (12825)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12825
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7104, Cols=5721
+Density [2-Mode] = 0.00026527
+Average Degree = 1.68124756
+````  
+
+We got 5721 authors. Network WArns.net. This network is to be used for further analysis.
+I will check and change the names of the authors manually (as Pajek can choose not the canonical one).  
+
+```` 
+7105 #DOBRYAKO_M
+7106 #RADAEV_V  
+7107 #PODVOYSK_D  --> #PODVOISK_D
+7108 #YANITSKY_O -->  #YANITSKI_O
+```` 
