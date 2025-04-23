@@ -175,12 +175,6 @@ Finding problematic authors in transposed network:
 561 YANITSKI_O
 3955 YANITZKY_O
 
-132 PODVOYSK_D
-3536 PODVOISK_D
-
-3472 VALEREVI_R
-8 RADAEV_V
-
 3473 SERGEEVN_D
 1555 DOBRYAKO_M
 ```` 
@@ -223,8 +217,8 @@ Frequency distribution of cluster values:
 
 
 ````
-Create Constant partition (Dimension: 7104) (Constant: 0)
-Choose partition from Cluster (binarized) - as 1st; Choose Constant - as 2nd 
+Partition - Create Constant partition (Dimension: 7104) (Constant: 0)  
+Choose partition from Cluster (binarized) - as 1st; Choose Constant - as 2nd   
 Partitions - Fuse partitions
 ````  
 
@@ -296,8 +290,36 @@ Density [2-Mode] = 0.00026513
 Average Degree = 1.68085438
 ````  
 
+With Podvoisk  
 
+````
+132 PODVOYSK_D
+3536 PODVOISK_D
+````
 
+````  
+==============================================================================
+Info on 2-Mode Network 7. Shrinking N6 according to C24 [1,0] (12827)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12827
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+2-Mode Network: Rows=5723, Cols=7104
+Density [2-Mode] = 0.00026517
+Average Degree = 1.68098542
+````  
 
+With Radaev 
 
+````   
+3471 VALEREVI_R
+10 RADAEV_V
+````  
