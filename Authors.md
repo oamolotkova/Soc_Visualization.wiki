@@ -176,7 +176,7 @@ Finding problematic authors in transposed network:
 3955 YANITZKY_O
 
 132 PODVOYSK_D
-5773 PODVOISK_D
+3536 PODVOISK_D
 
 3472 VALEREVI_R
 8 RADAEV_V
@@ -198,9 +198,10 @@ Cluster - View/Edit Cluster - Add new vertex (292) - Add new vertex (561) - Add 
 ```` 
 Cluster - Make partition [dimension - number of authors -- 5726]  
 Partition --  Binarize partition [1-*]:
-```` 
+````  
 
-Info on binarized partition:
+Info on binarized partition:  
+
 ````
 ==============================================================================
 11. Binarized C10 [1-*] (5726)
@@ -217,13 +218,15 @@ Frequency distribution of cluster values:
          1         3    0.0524      5726  100.0000       292
  ----------------------------------------------------------------
        Sum      5726  100.0000
-````
+````  
+
 
 
 ````
 Create Constant partition (Dimension: 7104) (Constant: 0)
 Choose partition from Cluster (binarized) - as 1st; Choose Constant - as 2nd 
 Partitions - Fuse partitions
+````  
 
 ````
 ==============================================================================
@@ -242,12 +245,14 @@ Frequency distribution of cluster values:
          2      7104   55.3702     12830  100.0000 DOKTOROV_B(2023):151
  ----------------------------------------------------------------
        Sum     12830  100.0000
-````
+````  
+
 
 ````
 Partition - Binarize partition (1)
 Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] 
-````
+````  
+
 
 ````
 ==============================================================================
@@ -265,10 +270,12 @@ Frequency distribution of cluster values:
          1         3    0.0234     12830  100.0000 YANITSKY_O
  ----------------------------------------------------------------
        Sum     12830  100.0000
-````
+````  
+
 
 
 The result of shrinking:  
+
 ````
 ==============================================================================
 Info on 2-Mode Network 6. Shrinking N5 according to C14 [1,0] (12828)
