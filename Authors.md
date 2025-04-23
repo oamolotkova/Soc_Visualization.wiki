@@ -148,23 +148,149 @@ Saved as WArn.net: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects
 Network - 2-Mode Network - Transpose 2-Mode 
 ```` 
 
+````
+==============================================================================
+Info on 2-Mode Network 5. Transpose of N4 [2-Mode] (12830)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12830
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-```` 
-8489 YANITSKY_O
-7665 YANITSKI_O
-```` 
+2-Mode Network: Rows=5726, Cols=7104
+Density [2-Mode] = 0.00026504
+Average Degree = 1.68059236
+````
 
-In transposed 
+Finding problematic authors in transposed network:
 
 ```` 
 292 YANITSKY_O  
 561 YANITSKI_O
 3955 YANITZKY_O
+
+131 PODVOYSK_D
+3537 PODVOISK_D
+
+3472 VALEREVI_R
+8 RADAEV_V
+
+3473 SERGEEVN_D
+1555 DOBRYAKO_M
 ```` 
 
 Creating empty cluster  
 
 ```` 
-Cluster - View/Edit Cluster - Add new vertex (8489) - Add new vertex (7665)
+Cluster - Create empty Cluster
 ```` 
+
+```` 
+Cluster - View/Edit Cluster - Add new vertex (292) - Add new vertex (561) - Add new vertex (3955)
+```` 
+
+```` 
+Cluster - Make partition [dimension - number of authors -- 5726]  
+Partition --  Binarize partition [1-*]:
+```` 
+
+Info on binarized partition:
+````
+==============================================================================
+11. Binarized C10 [1-*] (5726)
+==============================================================================
+Dimension: 5726
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      5723   99.9476      5723   99.9476         1
+         1         3    0.0524      5726  100.0000       292
+ ----------------------------------------------------------------
+       Sum      5726  100.0000
+````
+
+
+````
+Create Constant partition (Dimension: 7104) (Constant: 0)
+Choose partition from Cluster (binarized) - as 1st; Choose Constant - as 2nd 
+Partitions - Fuse partitions
+
+````
+==============================================================================
+13. Fusion of C11 and C12 (12830)
+==============================================================================
+Dimension: 12830
+The lowest value:  0
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      5723   44.6064      5723   44.6064 ZBOROVSK_G
+         1         3    0.0234      5726   44.6298 YANITSKY_O
+         2      7104   55.3702     12830  100.0000 DOKTOROV_B(2023):151
+ ----------------------------------------------------------------
+       Sum     12830  100.0000
+````
+
+````
+Partition - Binarize partition (1)
+Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] 
+````
+
+````
+==============================================================================
+14. Binarized C13 [1] (12830)
+==============================================================================
+Dimension: 12830
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0     12827   99.9766     12827   99.9766 ZBOROVSK_G
+         1         3    0.0234     12830  100.0000 YANITSKY_O
+ ----------------------------------------------------------------
+       Sum     12830  100.0000
+````
+
+
+The result of shrinking:  
+````
+==============================================================================
+Info on 2-Mode Network 6. Shrinking N5 according to C14 [1,0] (12828)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12828
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10781              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=5724, Cols=7104
+Density [2-Mode] = 0.00026513
+Average Degree = 1.68085438
+````  
+
+
+
+
+
 
