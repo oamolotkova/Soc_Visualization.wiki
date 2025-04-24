@@ -397,8 +397,13 @@ Density [2-Mode] = 0.00026527
 Average Degree = 1.68124756
 ````  
 
-We got 5721 authors. Network WArns.net. This network is to be used for further analysis.
-I will check and change the names of the authors manually (as Pajek can choose not the canonical one).  
+We got 5721 authors. Network WArns.net: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+
+I will check and change the names of the authors manually (as Pajek can choose not the canonical one).   
+
+````
+Network - Create Partition - Vertex Labels  
+````  
 
 ```` 
 7105 #DOBRYAKO_M
@@ -406,3 +411,5 @@ I will check and change the names of the authors manually (as Pajek can choose n
 7107 #PODVOYSK_D  --> #PODVOISK_D
 7108 #YANITSKY_O -->  #YANITSKI_O
 ```` 
+
+![2025-04-24_15-40-09](https://github.com/user-attachments/assets/40b42661-25e5-4e7d-a98b-e8d09fe214fe)
