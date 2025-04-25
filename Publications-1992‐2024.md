@@ -61,7 +61,17 @@ Productive journals:
 ![2025-04-25_16-46-53](https://github.com/user-attachments/assets/f9956a6e-7221-411f-9c28-da1e4fbaef09)  
 
 
-Authors number in publications:  
+Percent of publications by authors' number:  
+![AUTHORS_plot_clean](https://github.com/user-attachments/assets/ef7d0f34-f971-467a-8dea-3d106f8ffc1e)
 
-![2025-04-25_16-46-53](https://github.com/user-attachments/assets/8c5407b3-91d5-4d91-bd3b-d42f91b269d0)
+
+Percent of publications by authors' number (dynamic):  
+
+![AUTHORS_DYNAMIC_plot_clean](https://github.com/user-attachments/assets/bbf957a1-8a99-4707-b621-a7ef3c22a14a)
+
+Average number of authors in publications (dynamic):  
+
+![cor_one_plot](https://github.com/user-attachments/assets/b5e9ce23-3ca4-4883-bee8-dd5110f6c9da)
+
+
 
