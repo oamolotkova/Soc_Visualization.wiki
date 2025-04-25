@@ -420,8 +420,7 @@ File with name partition )Name_partition_of_WArns.clu) saved here: https://disk.
 # Subnetworks WA for 1992-2002; 2003-2013; 2014-2024  
 
 
-We will have to make subnetworks of WArns.net for 2010-2021. We will use partition Year.clu.
+We will have to make subnetworks of WArns.net for 1992-2002; 2003-2013; 2014-2024. We will use partition Year.clu.
 Year.clu - File contains mistakes and can't be read. I cleaned it and created YearC.clu. Saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
-For 108614 of all works, we have 0 value for 1876 nodes. There are other "strange" dates, like 1005, 1196, etc.
-We look at the years for hits (DC.clu = 1).
+
