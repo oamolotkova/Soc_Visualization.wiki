@@ -19,7 +19,7 @@ summary(df_ex$PY)
  237  255  304  326  337  359  370  359  365  327  268  276    1    3
 ```` 
 
-Надо убрать нули, а также публикацию за 2025 год.  
+We should remove NA's and publication from 2025.  
 
 
 
@@ -39,7 +39,8 @@ summary(df_2$PY)
  237  255  304  326  337  359  370  359  365  327  268  276 
 ```` 
 
-![YEARS_plot_clean](https://github.com/user-attachments/assets/883ab7c5-66d5-4729-9992-3a0dfa6e0b7c)
+![YEARS_plot_clean](https://github.com/user-attachments/assets/ed505e81-7582-4c28-87ba-92a43437505f)
+
 
 
 Data types:  
@@ -62,16 +63,17 @@ Productive journals:
 
 
 Percent of publications by authors' number:  
-![AUTHORS_plot_clean](https://github.com/user-attachments/assets/ef7d0f34-f971-467a-8dea-3d106f8ffc1e)
-
+![AUTHORS_plot_clean](https://github.com/user-attachments/assets/1e02579b-0ec7-48ef-b84b-1a55e7aa24b2)
 
 Percent of publications by authors' number (dynamic):  
 
-![AUTHORS_DYNAMIC_plot_clean](https://github.com/user-attachments/assets/bbf957a1-8a99-4707-b621-a7ef3c22a14a)
+![AUTHORS_DYNAMIC_plot_clean](https://github.com/user-attachments/assets/d70a50cd-87f6-4522-a88e-9434737ae40c)
+
 
 Average number of authors in publications (dynamic):  
 
-![cor_one_plot](https://github.com/user-attachments/assets/b5e9ce23-3ca4-4883-bee8-dd5110f6c9da)
+![cor_one_plot_clean](https://github.com/user-attachments/assets/861773f3-b812-44be-8ea9-80272d9c7599)
+
 
 
 
