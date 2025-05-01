@@ -45,10 +45,8 @@ summary(df_2$PY)
 
 Data types:  
 ```` 
-     ARTICLE      ARTICLE; BOOK CHAPTER      ARTICLE; EARLY ACCESS 
-                      6215                          2                          7 
-ARTICLE; PROCEEDINGS PAPER 
-                        31 
+      ARTICLE      ARTICLE; BOOK CHAPTER      ARTICLE; EARLY ACCESS ARTICLE; PROCEEDINGS PAPER 
+                      7032                          2                          7                         39 
 ```` 
 
 
