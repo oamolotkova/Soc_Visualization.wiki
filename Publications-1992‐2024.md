@@ -4,6 +4,34 @@ Info on Clean.WoS from bibliometrics:
 File Clean_WoS_Soc_1992-2024.xlsx saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
 
+The difference between datasets used in previous analysis (by Daria Maltseva - 1992-2022) and updated one (by me - 1992-2024) is number of publication types. In 1992-2022 dataset ("CompleteData_Sociology.txt" ANR-Lab General\Projects\WoS Russian Science\WoS Russia\Subsets\Preprocessing for Pajek\Sociology) all publication types are used while in 1992-2024 dataset only articles are used.  
+
+````
+Soc_1992_2024 <- read_excel("C:\\Users\\olgam\\Downloads\\Clean_WoS_Soc_1992-2024_for_comparison.xlsx")
+Soc_1992_2024$DT <- as.factor(Soc_1992_2024$DT)
+summary(Soc_1992_2024$DT)
+
+
+ARTICLE      ARTICLE; BOOK CHAPTER      ARTICLE; EARLY ACCESS ARTICLE; PROCEEDINGS PAPER 
+                      7033                          2                         10                         39 
+````  
+
+```` 
+CompleteData_Sociology <- read_excel("C://Users//olgam//Downloads//CompleteData_Sociology_for comparison.xlsx")
+CompleteData_Sociology$DT <- as.factor(CompleteData_Sociology$DT)
+summary(CompleteData_Sociology$DT)
+
+ ARTICLE      ARTICLE; BOOK CHAPTER      ARTICLE; EARLY ACCESS ARTICLE; PROCEEDINGS PAPER 
+                      6227                          2                         23                         39 
+         BIOGRAPHICAL-ITEM                BOOK REVIEW  BOOK REVIEW; EARLY ACCESS                 CORRECTION 
+                        39                        524                          2                          1 
+                DISCUSSION         EDITORIAL MATERIAL   ITEM ABOUT AN INDIVIDUAL                     LETTER 
+                        27                        413                          3                         19 
+                      NOTE          PROCEEDINGS PAPER                    REPRINT                     REVIEW 
+                        47                        478                          1                         70 
+````  
+
+
 # Visualizations  
 
 ````
