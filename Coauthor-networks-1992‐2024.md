@@ -237,5 +237,241 @@ Frequency distribution of cluster values:
 
 Saved as Weak_comp_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
+Line cut + deleting isolates
 
+````
+[Look at the line values]
+Network - Info - Line values [write the number of clusters to which you`d like to split the line values - 17]
+[Choose the threshold]
+Network - Create new network - Transform - Remove - Lines with value - Lower than [treshold - 3]
+[To remove isolates]
+Network - Create Partition - Centrality - Degree - All [look at partition, see cluster 0] 
+````  
+
+````
+==============================================================================
+102. All Degree Partition of N35 (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:  0
+The highest value: 7
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      5540   96.8701      5540   96.8701         3
+         1       132    2.3081      5672   99.1782         1
+         2        33    0.5770      5705   99.7552         5
+         3         7    0.1224      5712   99.8776        93
+         4         4    0.0699      5716   99.9475       303
+         5         1    0.0175      5717   99.9650        62
+         7         2    0.0350      5719  100.0000        78
+ ----------------------------------------------------------------
+       Sum      5719  100.0000
+````  
+
+
+
+````
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [1-*, i.e. don't include cluster 0] 
+We get the network without isolates. 
+````
+
+Info on network without isolates:  
+
+````
+==============================================================================
+36. Extracting N35 according to C102 [1-*] (179)
+==============================================================================
+Number of vertices (n): 179
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              0
+Number of lines with value#1              0            127
+----------------------------------------------------------
+Total number of lines                     0            127
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00792734
+Density2 [no loops allowed] = 0.00797188
+Average Degree = 1.41899441
+````
+179 nodes  
+
+````
+==============================================================================
+107. Canonized [Decreasing frequencies] C106 (179)
+==============================================================================
+Dimension: 179
+The lowest value:  1
+The highest value: 6
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       132   73.7430       132   73.7430 #DOBRYAKO_M
+         2        33   18.4358       165   92.1788 ZBOROVSK_G
+         3         7    3.9106       172   96.0894 TROTSUK_I
+         4         4    2.2346       176   98.3240 PUZANOVA_Z
+         5         2    1.1173       178   99.4413 KOROTAYE_A
+         6         1    0.5587       179  100.0000 GASPARIS_A
+ ----------------------------------------------------------------
+       Sum       179  100.0000
+````  
+
+Saved the groups having at least 3 works written together: Co_cut_3pub.net. And partition: Canonized_part_3pub.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+
+The brief picture is:
+
+![2025-05-04_15-42-24](https://github.com/user-attachments/assets/244e81a5-de8f-4e3a-bc73-1effb9747f22)
+
+# Cn -- 2nd network of collaboration   
+
+In this network, we can measure the level of collaborativenness for top-authors according to the number of works.
+
+[Pajek's macros for analysis of bibliographic networks](https://github.com/bavla/biblio/wiki/macros)  
+
+
+Open network WArns_1992-2024.net:
+````
+==============================================================================
+Info on 2-Mode Network 37. C:\Users\olgam\Downloads\WArns_1992-2024.net [2-Mode] (12799)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12799
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7080, Cols=5719
+Density [2-Mode] = 0.00026512
+Average Degree = 1.67747480
+````
+
+````
+Network/Create Vector/Centrality/Degree/Output
+````  
+
+
+````
+==============================================================================
+17. Output Degree of N37 (12799)
+==============================================================================
+Dimension: 12799
+The lowest value:                         0.0000
+The highest value:                       15.0000
+--------------------------------------------------------
+Sum (all values):                     10735.0000
+````
+
+````
+Network/2-Mode Network/Partition into 2 Modes
+````  
+
+````
+==============================================================================
+108. 2-Mode partition of N37 (12799)
+==============================================================================
+Dimension: 12799
+The lowest value:  1
+The highest value: 2
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1      7080   55.3168      7080   55.3168 DOKTOROV_B(2023):151
+         2      5719   44.6832     12799  100.0000 #DOBRYAKO_M
+ ----------------------------------------------------------------
+       Sum     12799  100.0000
+````
+
+````
+Operations/Vector+Partition/Extract Subvector [1] = V1
+````  
+
+````
+==============================================================================
+27. Extracting from V26 vertices determined by C110 [1] (7080)
+==============================================================================
+Dimension: 7080
+The lowest value:                         1.0000
+The highest value:                       15.0000
+--------------------------------------------------------
+Sum (all values):                     10735.0000
+````
+
+````
+Vector/Create Constant Vector [n1,1] = V2
+````  
+
+```` 
+select V1 as Second vector  
+Vectors/Max(First,Second)
+````  
+
+````
+==============================================================================
+29. Max of V28 and V27 (7080)
+==============================================================================
+Dimension: 7080
+The lowest value:                         1.0000
+The highest value:                       15.0000
+--------------------------------------------------------
+Sum (all values):                     10735.0000
+````  
+
+
+```` 
+Vector/Transform/Invert
+```` 
+
+````
+==============================================================================
+30. Inverse of V29 (7080)
+==============================================================================
+Dimension: 7080
+The lowest value:                         0.0667
+The highest value:                        1.0000
+--------------------------------------------------------
+Sum (all values):                      5719.6773
+````
+ 
+````
+Operations/Network+Vector/Vector#Network/Output = n(N)
+````  
+
+
+````
+==============================================================================
+Info on 2-Mode Network 38. Rows of N37 "multiplied" by V25 (12799)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12799
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           4694              0
+Number of lines with value#1           6041              0
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7080, Cols=5719
+Density [2-Mode] = 0.00026512
+Average Degree = 1.67747480
 ````
