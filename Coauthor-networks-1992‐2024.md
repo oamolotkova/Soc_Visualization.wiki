@@ -337,6 +337,7 @@ In this network, we can measure the level of collaborativenness for top-authors 
 
 [Pajek's macros for analysis of bibliographic networks](https://github.com/bavla/biblio/wiki/macros)  
 
+Recording macro:  
 
 Open network WArns_1992-2024.net:
 ````
@@ -474,4 +475,250 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=7080, Cols=5719
 Density [2-Mode] = 0.00026512
 Average Degree = 1.67747480
+````  
+
+Network Norm2_WArns_1992-2024.net and macro norm2.mcr saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+
+
 ````
+Choose WArns_1992-2024.net as first
+Network - 2-Mode Network - Transpose 2-Mode  
+````
+
+````
+==============================================================================
+Info on 2-Mode Network 41. Transpose of N37 [2-Mode] (12799)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12799
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=5719, Cols=7080
+Density [2-Mode] = 0.00026512
+Average Degree = 1.67747480
+````  
+
+````
+Choose Transposed Network WArns as 1st netw -- Normalized Network N as 2nd netw (by norm2.mcr)
+Networks - Multiply Networks - Cn.net
+````  
+
+````
+==============================================================================
+42. Multiplying N41 * N40 [1-Mode] (5719)
+==============================================================================
+Number of vertices (n): 5719
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           1714              0
+Number of lines with value#1          14099              0
+----------------------------------------------------------
+Total number of lines                 15813              0
+----------------------------------------------------------
+Number of loops                        5719              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00048348
+Average Degree = 5.52998776
+````
+
+````
+Network - Create Vector - Get loops
+````   
+ 
+**Total contribution (in sense of fractional approach): move the diagonal of Cn to a vector (get loops)**
+
+```` 
+==============================================================================
+36. Loops from N42 (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:                         0.0667
+The highest value:                       38.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       539                     38.0000   KRAVCHEN_S
+         2        93                     36.5000   TROTSUK_I
+         3       147                     32.2317   TOSHCHEN_Z
+         4         4                     30.0000   #YANITSKY_O
+         5       206                     24.1548   ROMANOVS_N
+         6       410                     23.6667   LAPIN_N
+         7         5                     22.1667   ZBOROVSK_G
+         8       544                     22.0000   OBRAZTSO_I
+         9       239                     21.9762   LEVASHOV_V
+        10       146                     21.6667   TIKHONOV_N
+--------------------------------------------------------
+Sum (all values):                      7080.0000
+
+````   
+
+**Self-sufficiency = total contribution / indegree (author`s N of works).**
+
+```` 
+select the WArns_1992-2024.net 
+-- Network/Create Vector/Centrality/Degree/Input
+-- Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+-- Operations /Vector+Partition/Extract SubVector [2]
+-- File/Vector/Change Label [author's total N of works]
+select the Total contribution vector as First
+select the author's total N of works vector as Second
+-- Vectors/Divide (First/Second)
+-- File/Vector/Change Label [self-sufficiency]  
+````  
+
+````
+==============================================================================
+41. self-sufficiency (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:                         0.0667
+The highest value:                        1.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       127                      1.0000
+         2       511                      1.0000
+         3      2047                      1.0000
+         4      2046                      1.0000
+         5      5716                      1.0000
+         6      4092                      1.0000
+         7       510                      1.0000
+         8      2043                      1.0000
+         9      4086                      1.0000
+        10      2041                      1.0000
+--------------------------------------------------------
+Sum (all values):                      3556.5054
+
+Arithmetic mean:                          0.6219
+Median:                                   0.5000
+Standard deviation:                       0.2983
+ 2.5% Quantile:                           0.1667
+ 5.0% Quantile:                           0.2000
+95.0% Quantile:                           1.0000
+97.5% Quantile:                           1.0000
+````  
+
+````
+**collaborativeness** = 1 - self-sufficiency
+select the Collaboration Cn network
+-- Vector/Create Constant Vector [OK]     
+   Constant [1.0000] vector (5719) - 1.0000   
+select the self-sufficiency vector as Second
+-- Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+-- File/Vector/Change Label [collaborativeness]
+````  
+I didn't understand if we should delete loops to create Cn network or not so i created 2 versions (with loops and without loops).  
+
+````
+==============================================================================
+43. Collaborativeness (with loops) (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:                         0.0000
+The highest value:                        0.9333
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1481                      0.9333   BATKHINA_A
+         2      5701                      0.9333   MIJTS_E
+         3      5700                      0.9333   ZAHAJ_S
+         4      5699                      0.9333   PRANICEV_D
+         5      5698                      0.9333   RUTENFRA_M
+         6      5697                      0.9333   STATOVCI_A
+         7      5696                      0.9333   UKA_F
+         8      5695                      0.9333   PAPAGEOR_P
+         9      5694                      0.9333   HAMZALLA_O
+        10      5693                      0.9333   AKSOZ-EF_I
+--------------------------------------------------------
+Sum (all values):                      2162.4946
+
+Arithmetic mean:                          0.3781
+Median:                                   0.5000
+Standard deviation:                       0.2983
+ 2.5% Quantile:                           0.0000
+ 5.0% Quantile:                           0.0000
+95.0% Quantile:                           0.8000
+97.5% Quantile:                           0.8333
+````  
+
+````
+==============================================================================
+45. Collaborativeness without loops (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:                         0.0000
+The highest value:                        0.9333
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1481                      0.9333   BATKHINA_A
+         2      5701                      0.9333   MIJTS_E
+         3      5700                      0.9333   ZAHAJ_S
+         4      5699                      0.9333   PRANICEV_D
+         5      5698                      0.9333   RUTENFRA_M
+         6      5697                      0.9333   STATOVCI_A
+         7      5696                      0.9333   UKA_F
+         8      5695                      0.9333   PAPAGEOR_P
+         9      5694                      0.9333   HAMZALLA_O
+        10      5693                      0.9333   AKSOZ-EF_I
+--------------------------------------------------------
+Sum (all values):                      2162.4946
+
+Arithmetic mean:                          0.3781
+Median:                                   0.5000
+Standard deviation:                       0.2983
+ 2.5% Quantile:                           0.0000
+ 5.0% Quantile:                           0.0000
+95.0% Quantile:                           0.8000
+97.5% Quantile:                           0.8333
+````  
+
+
+````
+**Ordering**
+Order by Total contribution:
+-- select the Total contribution vector
+-- Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
+-- Permutation/Mirror Permutation - сделали их на первых местах 1-2-3... 
+-- Operations/Network+Permutation/Reorder Network - по этому permutation изменили порядок сети 
+-- File/Network/Change Label: Reordered Collaboration 2 [Cn]]
+-- Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора total contribution 
+-- File/Vector/Change Label [Ordered self|total-contribution]
+...
+select the author's total N of works
+Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
+File/Vector/Change Label [Ordered author's total N of works]
+...
+select the collaborativeness vector 
+Operations/Vector+Permutation/Reorder Vector
+File/Vector/Change Label [Ordered collaborativness]
+...
+the result is a table of 
+- ordered self contribution 
+- ordered total N of works 
+- ordered collaborativeness
+Save them as vectors 
+Save the reordered network    
+Insert into Excel
+````  
+
+
