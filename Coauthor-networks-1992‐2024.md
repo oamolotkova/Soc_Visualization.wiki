@@ -721,4 +721,100 @@ Save the reordered network
 Insert into Excel
 ````  
 
+# Ct' collaboration network
+Strict collaboration (Newman).  
 
+````
+select/read network WArns_1992-2024.net
+Network/Create Vector/Centrality/Degree/Output
+Network/2-Mode Network/Partition into 2 Modes
+Operations/Vector+Partition/Extract Subvector [1] = V1
+Vector/Create Constant Vector [7080,1] = V2
+select V1 as First vector
+select V2 as Second vector
+Vectors/Subtract (First-Second)
+Vectors/Max(First,Second)
+Vector/Transform/Invert
+select network WArns_1992-2024.net
+Operations/Network+Vector/Vector#Network/Output = n'(N)
+````
+
+
+````
+==============================================================================
+Info on 2-Mode Network 47. Rows of N37 "multiplied" by V54 (12799)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12799
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           7796              0
+Number of lines with value#1           2939              0
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7080, Cols=5719
+Density [2-Mode] = 0.00026512
+Average Degree = 1.67747480
+````    
+
+
+```` 
+-- Normalized netw N (macro2.mcr) - Transpose - > Transposed norm netw N - as 1st network 
+-- Normalized 2-mode netw N' (macro2p.mcr) - as 2nd network    
+Multiply 
+````   
+    
+
+```` 
+==============================================================================
+50. Multiplying N49 * N47 [1-Mode] (5719)
+==============================================================================
+Number of vertices (n): 5719
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           1685              0
+Number of lines with value#1          14128              0
+----------------------------------------------------------
+Total number of lines                 15813              0
+----------------------------------------------------------
+Number of loops                        5719              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00048348
+Average Degree = 5.52998776
+````  
+
+```` 
+Remove loops
+Arcs -> Edges - Bidirectional only - SUM values Получаем сеть Ct'.net  
+```` 
+
+```` 
+==============================================================================
+52. Ct (5719)
+==============================================================================
+Number of vertices (n): 5719
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1133
+Number of lines with value#1              0           3914
+----------------------------------------------------------
+Total number of lines                     0           5047
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00030862
+Density2 [no loops allowed] = 0.00030867
+Average Degree = 1.76499388
+```` 
