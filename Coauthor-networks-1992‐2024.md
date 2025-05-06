@@ -876,7 +876,8 @@ There seems to be a problem with Balabanova and Efendiev, i should shrink them
 ![2025-05-06_13-58-57](https://github.com/user-attachments/assets/c61f8654-937f-42f6-b907-bdd7773a72db)  
 
 Island 2 - 109
-![2025-05-06_14-08-50](https://github.com/user-attachments/assets/e240e169-c6be-4c0a-8c3a-8e013f1dda8a)
+![2025-05-06_14-08-50](https://github.com/user-attachments/assets/bf4f0403-ae10-4dee-938b-a2fc8539625d)
+
 
 A Totsuk-Trotsuk problem  
 ![2025-05-06_14-09-10](https://github.com/user-attachments/assets/4dfae641-8001-437c-a169-62b987d38000)
@@ -886,7 +887,7 @@ Island 3 - 66
 ![2025-05-06_14-19-24](https://github.com/user-attachments/assets/b1c1d1ef-6a3e-490c-8d62-499d75af6c78)
 
 
-Osadhaya problem  
+Osadchaya problem  
 ![2025-05-06_14-19-45](https://github.com/user-attachments/assets/c58ec4e5-51be-44ea-a308-fbb8ed4dbac8)
 
 
