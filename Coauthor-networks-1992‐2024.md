@@ -818,3 +818,109 @@ Density1 [loops allowed]    = 0.00030862
 Density2 [no loops allowed] = 0.00030867
 Average Degree = 1.76499388
 ```` 
+
+## Islands  
+
+````
+Network - Create Partition - Islands - Generate Networks with Islands [нужно нажать эту опцию]
+Network - Create Partition - Islands - Line Weights [указать минимальный и максимальный размеры подгрупп; 5:200]
+````  
+
+170 islands, 68% don't make up any clusters.  
+
+```` 
+==============================================================================
+125. Canonized [Decreasing frequencies] C123 (5719)
+==============================================================================
+Dimension: 5719
+The lowest value:    0
+The highest value: 170
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3912   68.4036      3912   68.4036 #YANITSKY_O
+         1       150    2.6228      4062   71.0264 TEV_D
+         2       109    1.9059      4171   72.9323 #PODVOYSK_D
+         3        66    1.1540      4237   74.0864 ANISIMOV_A
+         4        35    0.6120      4272   74.6984 ZBOROVSK_G
+         5        32    0.5595      4304   75.2579 ZHALSANO_V
+         6        32    0.5595      4336   75.8175 GIMPELSO_V
+         7        30    0.5246      4366   76.3420 DENISENK_M
+         8        29    0.5071      4395   76.8491 KOVALENK_S
+         9        28    0.4896      4423   77.3387 USTYUZHA_V
+        10        23    0.4022      4446   77.7409 SOBOTKA_T
+        11        23    0.4022      4469   78.1430 IARSKAIA_E
+        12        20    0.3497      4489   78.4927 ARUTYUNO_E
+        13        19    0.3322      4508   78.8250 DOROFEEV_Z
+        14        18    0.3147      4526   79.1397 PETROV_A
+        15        17    0.2973      4543   79.4370 KUZNETSO_N
+        16        17    0.2973      4560   79.7342 IVANOV_V
+        17        16    0.2798      4576   80.0140 VANKE_A
+        18        16    0.2798      4592   80.2938 MATVEEVA_N
+        19        16    0.2798      4608   80.5735 GRIGORIE_S
+        20        16    0.2798      4624   80.8533 VORONIN_G
+
+````   
+
+````
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [island number]    
+````  
+
+Island 1 - 150
+![2025-05-06_13-58-35](https://github.com/user-attachments/assets/938d4edd-e9b5-4686-8d0e-b969fff274c7)
+
+
+There seems to be a problem with Balabanova and Efendiev, i should shrink them  
+![2025-05-06_13-58-57](https://github.com/user-attachments/assets/c61f8654-937f-42f6-b907-bdd7773a72db)  
+
+Island 2 - 109
+![2025-05-06_14-08-50](https://github.com/user-attachments/assets/e240e169-c6be-4c0a-8c3a-8e013f1dda8a)
+
+A Totsuk-Trotsuk problem  
+![2025-05-06_14-09-10](https://github.com/user-attachments/assets/4dfae641-8001-437c-a169-62b987d38000)
+
+
+Island 3 - 66  
+![2025-05-06_14-19-24](https://github.com/user-attachments/assets/b1c1d1ef-6a3e-490c-8d62-499d75af6c78)
+
+
+Osadhaya problem  
+![2025-05-06_14-19-45](https://github.com/user-attachments/assets/c58ec4e5-51be-44ea-a308-fbb8ed4dbac8)
+
+
+## Weak component  
+
+````
+Network - Create partition - Components - Weak / Strong [min 2]
+````  
+
+````
+Operations - Network + Partitions - Extract - Subnetwork induced by the union of selected clusters [1-*]
+````    
+
+```` 
+==============================================================================
+131. Canonized [Decreasing frequencies] C130 (1807)
+==============================================================================
+Dimension: 1807
+The lowest value:    1
+The highest value: 170
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       150    8.3011       150    8.3011 TEV_D
+         2       109    6.0321       259   14.3331 #PODVOYSK_D
+         3        66    3.6525       325   17.9856 ANISIMOV_A
+         4        35    1.9369       360   19.9225 ZBOROVSK_G
+         5        32    1.7709       392   21.6934 GIMPELSO_V
+         6        32    1.7709       424   23.4643 ZHALSANO_V
+         7        30    1.6602       454   25.1245 DENISENK_M
+         8        29    1.6049       483   26.7294 KOVALENK_S
+         9        28    1.5495       511   28.2789 USTYUZHA_V
+        10        23    1.2728       534   29.5517 IARSKAIA_E
+```` 
+
