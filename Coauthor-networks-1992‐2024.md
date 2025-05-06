@@ -958,4 +958,34 @@ Frequency distribution of cluster values:
         10        19    0.4894       996   25.6569 DOROFEEV_Z
 
 ```` 
-Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+
+
+# Ct with additional shrink of authors  
+
+BALABANO_S, BALABANO_A, BALABANO_E seem to be different people. I didn't find BALABANO_G in "Titles".  
+EFENDIEV_A (141), EFFENDIY_A (3540), EFFENDIE_A (4273) seem to be one person EFENDIEV_A
+TOTSUK_I (4590), TROTSUK_I (94) seem to be one person TROTSUK_I  
+OSADCHAY_G (66), OSSADCHA_G (3847) seem to be one person OSADCHAY_G  
+
+
+````
+==============================================================================
+Info on 2-Mode Network 74. WArns_1992-2024_new (12795)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12795
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7080, Cols=5715
+Density [2-Mode] = 0.00026531
+Average Degree = 1.67799922
+````  
+Saved as WArns_1992-2024_new.net  here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
