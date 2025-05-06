@@ -208,7 +208,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum      5719  100.0000
 ```` 
-32% of papers are single-authored. 27%, 17% and 10% have 1, 2, and 3 collaborators. Partition saved as Collaborators_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+32% of papers are single-authored. 27%, 17% and 11% have 1, 2, and 3 collaborators. Partition saved as Collaborators_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
 
 ## Weak component  
@@ -927,8 +927,8 @@ Network - Create partition - Components - Weak [min 2]
 ````  
 
 ````
-Operations - Network + Partitions - Extract - Subnetwork induced by the union of selected clusters [1-*]
-Partition - Canonical Partition
+Operations - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1-*]
+Partition - Canonical Partition - Decreasing frequencies
 ````    
 
 Number of components: 884
@@ -958,4 +958,4 @@ Frequency distribution of cluster values:
         10        19    0.4894       996   25.6569 DOROFEEV_Z
 
 ```` 
-
+Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
