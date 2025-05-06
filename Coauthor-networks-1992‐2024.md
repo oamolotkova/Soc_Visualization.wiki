@@ -40,7 +40,7 @@ Sum (all values):                     10735.0000
 ````  
 
 
-We save this vector to make a distribution of works and authors as WA_indegree_1992-2024.vec.
+We save this vector to make a distribution of works and authors as WA_indegree_1992-2024.vec here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 # Co - 1st network of co-authorship  
 
@@ -210,32 +210,50 @@ Frequency distribution of cluster values:
 ```` 
 32% of papers are single-authored. 27%, 17% and 10% have 1, 2, and 3 collaborators. Partition saved as Collaborators_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
+
+## Weak component  
+
 ````
-Network - Create components - Partition - Weak components [2]
+Network - Create Partition - Components - Weak [2]
 
 Number of components: 884
 Size of the largest component: 717 vertices (12.537%).
 ````
 
 ````
+Operations - Network + Partitions - Extract - Subnetwork induced by the union of selected clusters [1-*]
+Partition - Canonical Partition - With Decreasing Frequences
+````  
+
+````
+==============================================================================
+140. Canonized [Decreasing frequencies] C139 (3882)
+==============================================================================
+Dimension: 3882
+The lowest value:    1
+The highest value: 884
+
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         0      1837   32.1210      1837   32.1210 #YANITSKY_O
-         1       717   12.5372      2554   44.6582 #DOBRYAKO_M
-         2        35    0.6120      2589   45.2702 ZBOROVSK_G
-         3        66    1.1540      2655   46.4242 ANISIMOV_A
-         4         2    0.0350      2657   46.4592 GRIGORIE_E
-         5         3    0.0525      2660   46.5116 ROMANOV_A
-         6         3    0.0525      2663   46.5641 ZADORIN_I
-         7         7    0.1224      2670   46.6865 ZDRAVOMY_E
-         8        13    0.2273      2683   46.9138 FEIGINA_A
-         9         4    0.0699      2687   46.9837 KOLOSOVA_E
-        10         4    0.0699      2691   47.0537 SOLODNIK_V
+         1       717   18.4699       717   18.4699         1
+         2        66    1.7002       783   20.1700         5
+         3        35    0.9016       818   21.0716         4
+         4        32    0.8243       850   21.8959       101
+         5        32    0.8243       882   22.7202        35
+         6        29    0.7470       911   23.4673        72
+         7        23    0.5925       934   24.0598       690
+         8        23    0.5925       957   24.6522       146
+         9        20    0.5152       977   25.1674       123
+        10        19    0.4894       996   25.6569        37
+
 ````
 
-Saved as Weak_comp_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+Saved as Weak_comp_Co_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+
+
+## Line cut  
 
 Line cut + deleting isolates
 
@@ -325,13 +343,14 @@ Frequency distribution of cluster values:
        Sum       179  100.0000
 ````  
 
-Saved the groups having at least 3 works written together: Co_cut_3pub.net. And partition: Canonized_part_3pub.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 The brief picture is:
 
-![2025-05-04_15-42-24](https://github.com/user-attachments/assets/244e81a5-de8f-4e3a-bc73-1effb9747f22)
+![2025-05-04_15-42-24](https://github.com/user-attachments/assets/244e81a5-de8f-4e3a-bc73-1effb9747f22)  
 
-# Cn -- 2nd network of collaboration   
+Saved the groups having at least 3 works written together: Co_cut_3pub.net. And partition: Canonized_part_3pub.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+
+# Cn - 2nd network of collaboration   
 
 In this network, we can measure the level of collaborativenness for top-authors according to the number of works.
 
@@ -530,12 +549,17 @@ Number of multiple lines                  0              0
 Density [loops allowed] = 0.00048348
 Average Degree = 5.52998776
 ````
+I didn't understand if we should delete loops to create Cn network or not so i created 2 versions (with loops and without loops).  
+in [Vlado's github](https://github.com/bavla/SocNet/wiki/Coauthor#collaborativeness-index) we do not delete the loops. [In Daria's](https://github.com/Daria-Maltseva/WoS/wiki/soc_analysis#cn----2nd-network-of-collaboration) we do.  
+
+## Total Contribution
+
+
+**Total contribution (in sense of fractional approach): move the diagonal of Cn to a vector (get loops)**  
 
 ````
 Network - Create Vector - Get loops
 ````   
- 
-**Total contribution (in sense of fractional approach): move the diagonal of Cn to a vector (get loops)**
 
 ```` 
 ==============================================================================
@@ -563,6 +587,7 @@ Highest values:
 Sum (all values):                      7080.0000
 
 ````   
+## Self-sufficiency  
 
 **Self-sufficiency = total contribution / indegree (author`s N of works).**
 
@@ -613,6 +638,8 @@ Standard deviation:                       0.2983
 97.5% Quantile:                           1.0000
 ````  
 
+## Collaborativeness  
+
 ````
 **collaborativeness** = 1 - self-sufficiency
 select the Collaboration Cn network
@@ -622,7 +649,6 @@ select the self-sufficiency vector as Second
 -- Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
 -- File/Vector/Change Label [collaborativeness]
 ````  
-I didn't understand if we should delete loops to create Cn network or not so i created 2 versions (with loops and without loops).  
 
 ````
 ==============================================================================
@@ -692,6 +718,7 @@ Standard deviation:                       0.2983
 97.5% Quantile:                           0.8333
 ````  
 
+## Ordering  
 
 ````
 **Ordering**
@@ -720,6 +747,8 @@ Save them as vectors
 Save the reordered network    
 Insert into Excel
 ````  
+
+The table _Cn2 - ordered results.xlsx_ is saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 # Ct' collaboration network
 Strict collaboration (Newman).  
@@ -894,34 +923,39 @@ Osadchaya problem
 ## Weak component  
 
 ````
-Network - Create partition - Components - Weak / Strong [min 2]
+Network - Create partition - Components - Weak [min 2]
 ````  
 
 ````
 Operations - Network + Partitions - Extract - Subnetwork induced by the union of selected clusters [1-*]
+Partition - Canonical Partition
 ````    
+
+Number of components: 884
+ Size of the largest component: 717 vertices (12.537%).
 
 ```` 
 ==============================================================================
-131. Canonized [Decreasing frequencies] C130 (1807)
+137. Canonized [Decreasing frequencies] C136 (3882)
 ==============================================================================
-Dimension: 1807
+Dimension: 3882
 The lowest value:    1
-The highest value: 170
+The highest value: 884
 
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         1       150    8.3011       150    8.3011 TEV_D
-         2       109    6.0321       259   14.3331 #PODVOYSK_D
-         3        66    3.6525       325   17.9856 ANISIMOV_A
-         4        35    1.9369       360   19.9225 ZBOROVSK_G
-         5        32    1.7709       392   21.6934 GIMPELSO_V
-         6        32    1.7709       424   23.4643 ZHALSANO_V
-         7        30    1.6602       454   25.1245 DENISENK_M
-         8        29    1.6049       483   26.7294 KOVALENK_S
-         9        28    1.5495       511   28.2789 USTYUZHA_V
-        10        23    1.2728       534   29.5517 IARSKAIA_E
+         1       717   18.4699       717   18.4699 #DOBRYAKO_M
+         2        66    1.7002       783   20.1700 ANISIMOV_A
+         3        35    0.9016       818   21.0716 ZBOROVSK_G
+         4        32    0.8243       850   21.8959 ZHALSANO_V
+         5        32    0.8243       882   22.7202 GIMPELSO_V
+         6        29    0.7470       911   23.4673 KOVALENK_S
+         7        23    0.5925       934   24.0598 SOBOTKA_T
+         8        23    0.5925       957   24.6522 IARSKAIA_E
+         9        20    0.5152       977   25.1674 ARUTYUNO_E
+        10        19    0.4894       996   25.6569 DOROFEEV_Z
+
 ```` 
 
