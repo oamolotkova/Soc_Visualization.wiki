@@ -964,9 +964,9 @@ Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR
 # Ct with additional shrink of authors  
 
 BALABANO_S, BALABANO_A, BALABANO_E seem to be different people. I didn't find BALABANO_G in "Titles".  
-EFENDIEV_A (141), EFFENDIY_A (3540), EFFENDIE_A (4273) seem to be one person EFENDIEV_A
-TOTSUK_I (4590), TROTSUK_I (94) seem to be one person TROTSUK_I  
-OSADCHAY_G (66), OSSADCHA_G (3847) seem to be one person OSADCHAY_G  
+EFENDIEV_A (141), EFFENDIY_A (3540), EFFENDIE_A (4273) seem to be one person EFENDIEV_A  
+TOTSUK_I (4590), TROTSUK_I (94) seem to be one person TROTSUK_I    
+OSADCHAY_G (66), OSSADCHA_G (3847) seem to be one person OSADCHAY_G    
 
 
 ````
@@ -1048,4 +1048,37 @@ Island 2:
 Island 3:  
 ![2025-05-07_11-40-51](https://github.com/user-attachments/assets/448a5c6d-dd5e-440b-ae9a-d5471ea16cf1)
 
+Weak component  
 
+````
+==============================================================================
+Weak Components
+==============================================================================
+ Working...
+ Number of components: 884
+ Size of the largest component: 714 vertices (12.493%).
+ Time spent:  0:00:00
+````
+````
+==============================================================================
+171. Canonized [Decreasing frequencies] C170 (3878)
+==============================================================================
+Dimension: 3878
+The lowest value:    1
+The highest value: 884
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       714   18.4116       714   18.4116 #TROTSUK_I
+         2        65    1.6761       779   20.0877 #OSADCHAY_G
+         3        35    0.9025       814   20.9902 ZBOROVSK_G
+         4        32    0.8252       846   21.8154 ZHALSANO_V
+         5        32    0.8252       878   22.6405 GIMPELSO_V
+         6        29    0.7478       907   23.3883 KOVALENK_S
+         7        23    0.5931       930   23.9814 SOBOTKA_T
+         8        23    0.5931       953   24.5745 IARSKAIA_E
+         9        20    0.5157       973   25.0903 ARUTYUNO_E
+        10        19    0.4899       992   25.5802 DOROFEEV_Z
+````
