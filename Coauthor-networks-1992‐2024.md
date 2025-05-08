@@ -1081,4 +1081,166 @@ Frequency distribution of cluster values:
          8        23    0.5931       953   24.5745 IARSKAIA_E
          9        20    0.5157       973   25.0903 ARUTYUNO_E
         10        19    0.4899       992   25.5802 DOROFEEV_Z
-````
+````  
+
+Cluster - Create empty Cluster
+Cluster - View/Edit Cluster - Add new vertex (292) - Add new vertex (561) - Add new vertex (3955)
+Cluster - Make partition [dimension - number of authors -- 5706]  
+Partition --  Binarize partition [1-*]:
+Partition - Create Constant partition (Dimension: 7080) (Constant: 0)  
+Choose partition from Cluster (binarized) - as 1st; Choose Constant - as 2nd   
+Partitions - Fuse partitions  
+Partition - Binarize partition (1)
+Operations - Network+Partition - Shrink Network [Minimum number of lines between Clusters: 1, Cluster that will not be Shrunk: 0] 
+
+
+5119 ALTUKHOV_S  
+5554 ALTUKOV_S  
+
+1958 AVKSENTE_V  
+1953 AVKSENTI_V  
+3501 AVKSENTY_V 
+
+3446 BEDNIY_B
+3759 BEDNY_B
+3449 BEDNYI_B  
+
+2140 CHERNIH_A  
+2336 CHERNIKH_A  
+2337 CHERNYKH_A  
+
+3954 DROBIIZH_L  
+281 DROBIZHE_L  
+
+409 GRIGORIE_S  
+3489 GRIGORYE_S  
+
+3065 IGHITKHA_E  
+2545 IGITGHAN_E  
+4601 IGITHANY_E  
+2356 IGITKHAN_E  
+
+4258 KRUHMALE_O  
+579 KRUKHMAL_O  
+
+4919 MAZAEV_Y  
+4899 MAZAYEV_Y  
+
+2703 MTCHEDLO_M  
+3429 MTSHEDLO_M  
+
+4219 OMEL&#39;CHE_E  
+3285 OMEL&#39;TCH_E  
+884 OMELCHEN_E  
+
+5329 RYAZANTC_I  
+3563 RYAZANTS_I  
+
+3302 SHEVCHSH_A  
+620 SHEVCHUK_A  
+
+91 USTYUZHA_V  
+261 USTYZHAN_V  
+
+4716 VASIL&#39;EV_A  
+894 VASILEV_A  
+4429 VASILYEV_A  
+
+1753 VASILIEV_I  
+1285 VASILYEV_I  
+
+485 ZARUBINA_N  
+3580 ZAROUBIN_N  
+
+558 ZVONOVSK_V  
+3185 ZVONOVSS_V
+
+2002 JANITSKI_O  
+2011 JANITZKI_O  
+25 #YANITSKY_O  
+
+966 ZHELEZNI_A  
+1020 ZHELEZNY_A  
+
+3840 KOREL&#39;_L  
+1567 KOREL_L  
+
+2463 ABLAGEY_A  
+5606 ABLAZHEJ_A  
+
+2557 VLASOV_V  
+2932 VLASSOV_V  
+
+405 BARSOUKO_S  
+406 BARSUKOV_S  
+
+3041 BELIAEVA_L  
+611 BELYAEVA_L  
+
+1675 ASCHEULO_N  
+4821 ASHEULOV_N
+
+
+Additional try:  
+2356 IGITKHAN_E  
+3850 IGITKHAN_Y
+
+
+2535 O&#39;BRIEN_D  
+2531 OBRIEN_D  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
