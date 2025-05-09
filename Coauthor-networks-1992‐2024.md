@@ -1682,8 +1682,10 @@ Partition - Canonical Partition - Decreasing frequencies
 ````  
 
 Number of components: 872   
-Size of the largest component: 733 vertices (12.909%).
+Size of the largest component: 733 vertices (12.909%).  
 
+
+```` 
 ==============================================================================
 383. Canonized [Decreasing frequencies] C382 (3851)
 ==============================================================================
@@ -1705,8 +1707,7 @@ Frequency distribution of cluster values:
          8        23    0.5972       971   25.2142 IARSKAIA_E
          9        20    0.5193       991   25.7336 ARUTYUNO_E
         10        19    0.4934      1010   26.2270 DOROFEEV_Z
-
-
+```` 
 
 
 
