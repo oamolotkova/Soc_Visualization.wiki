@@ -1149,16 +1149,18 @@ I looked at the islands, productive authors, collabirativeness top and self-suff
 * Additional name:  
 * 2356 IGITKHAN_E, 3850 IGITKHAN_Y
 
-* 2535 O&#39;BRIEN_D, 2531 OBRIEN_D   
+* 2535 O&#39;BRIEN_D, 2531 OBRIEN_D 
 
-We got rid of 40 mistakes and the final network contains 5679 authors.
+* 861 BALABANO_E, 4192 BALABANO_G
+
+We got rid of 41 mistakes and the final network contains 5678 authors.
 
 ````
 ==============================================================================
-Info on 2-Mode Network 116. Shrinking N115 according to C349 [1,0] (12759)
+Info on 2-Mode Network 138. WArnsSS_1992-2024 (12758)
 ==============================================================================
 2-Mode Network.
-Number of vertices (n): 12759
+Number of vertices (n): 12758
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
@@ -1168,21 +1170,21 @@ Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
-2-Mode Network: Rows=5679, Cols=7080
-Density [2-Mode] = 0.00026699
-Average Degree = 1.68273376
+2-Mode Network: Rows=7080, Cols=5678
+Density [2-Mode] = 0.00026704
+Average Degree = 1.68286565
 ````  
 
 
-New net WArnsS_1992-2024.net saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
+New net WArnsSS_1992-2024.net saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
   
 ## WA distributions  
 
 ```` 
 ==============================================================================
-114. Input Degree of N117 (12759)
+144. Input Degree of N138 (12758)
 ==============================================================================
-Dimension: 12759
+Dimension: 12758
 The lowest value:                         0.0000
 The highest value:                       57.0000
 
@@ -1190,39 +1192,39 @@ Highest values:
 
       Rank    Vertex                       Value   Id
 --------------------------------------------------------
-         1      7110                     57.0000   #TROTSUK_I
-         2      7639                     40.0000   KRAVCHEN_S
-         3      7407                     38.0000   PUZANOVA_Z
-         4      7253                     37.0000   TOSHCHEN_Z
-         5      7115                     33.0000   ZBOROVSK_G
-         6      7090                     33.0000   ##YANITSKY_O
-         7      7169                     28.0000   IVANOV_V
-         8      7511                     27.0000   LAPIN_N
-         9      7312                     27.0000   ROMANOVS_N
-        10      7252                     26.0000   TIKHONOV_N
-        11      7183                     26.0000   GORSHKOV_M
-        12      7578                     25.0000   NARBUT_N
-        13      7345                     25.0000   LEVASHOV_V
-        14      7123                     24.0000   SOKOLOV_M
-        15      7113                     24.0000   #RADAEV_V
-        16      7644                     23.0000   OBRAZTSO_I
-        17      7585                     23.0000   GOLENKOV_Z
-        18      7347                     23.0000   SOROKIN_P
-        19      7186                     23.0000   KOROTAYE_A
-        20      7363                     21.0000   TEMNITSK_A
+         1      7111                     57.0000   #TROTSUK_I
+         2      7640                     40.0000   KRAVCHEN_S
+         3      7408                     38.0000   PUZANOVA_Z
+         4      7254                     37.0000   TOSHCHEN_Z
+         5      7116                     33.0000   ZBOROVSK_G
+         6      7091                     33.0000   ##YANITSKY_O
+         7      7170                     28.0000   IVANOV_V
+         8      7512                     27.0000   LAPIN_N
+         9      7313                     27.0000   ROMANOVS_N
+        10      7253                     26.0000   TIKHONOV_N
+        11      7184                     26.0000   GORSHKOV_M
+        12      7579                     25.0000   NARBUT_N
+        13      7346                     25.0000   LEVASHOV_V
+        14      7124                     24.0000   SOKOLOV_M
+        15      7114                     24.0000   #RADAEV_V
+        16      7645                     23.0000   OBRAZTSO_I
+        17      7586                     23.0000   GOLENKOV_Z
+        18      7348                     23.0000   SOROKIN_P
+        19      7187                     23.0000   KOROTAYE_A
+        20      7364                     21.0000   TEMNITSK_A
 --------------------------------------------------------
 Sum (all values):                     10735.0000
 
 Arithmetic mean:                          0.8414
 Median:                                   0.0000
-Standard deviation:                       1.9549
+Standard deviation:                       1.9557
  2.5% Quantile:                           0.0000
  5.0% Quantile:                           0.0000
 95.0% Quantile:                           3.0000
 97.5% Quantile:                           5.0000
 ````  
 
-We save this vector to make a distribution of works and authors as WArnsS_indegree_1992-2024.vec here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+We save this vector to make a distribution of works and authors as WArnsSS_indegree_1992-2024.vec here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 
 ## Co - 1st network of co-authorship
@@ -1230,31 +1232,31 @@ We save this vector to make a distribution of works and authors as WArnsS_indegr
 Non-normalized network, produced by multiplication:
 
 ````
-Choose WArnsS_1992-2024.net
+Choose WArnsSS_1992-2024.net
 Network - 2-mode network - Transpose 2-Mode
-Choose Transposed as first and WArnsS_1992-2024.net as second
+Choose Transposed as first and WArnsSS_1992-2024.net as second
 Networks - Multiply networks (Result as 1-Mode network - Yes) 
 ````  
 
 ```` 
 ==============================================================================
-119. Multiplying N118 * N117 [1-Mode] (5679)
+140. Multiplying N139 * N138 [1-Mode] (5678)
 ==============================================================================
-Number of vertices (n): 5679
+Number of vertices (n): 5678
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1          13121              0
+Number of lines with value=1          13118              0
 Number of lines with value#1           2612              0
 ----------------------------------------------------------
-Total number of lines                 15733              0
+Total number of lines                 15730              0
 ----------------------------------------------------------
-Number of loops                        5679              0
+Number of loops                        5678              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
-Density [loops allowed] = 0.00048783
-Average Degree = 5.54076422
+Density [loops allowed] = 0.00048791
+Average Degree = 5.54068334
 ````   
 
 ````
@@ -1264,61 +1266,61 @@ Network - Create new network - transform - Arcs to Edges - Bidirected only - Min
 
 ````
 ==============================================================================
-121. Bidirected Arcs to Edges (MIN) of N120 (5679)
+142. CoSS_1992-2024 (5678)
 ==============================================================================
-Number of vertices (n): 5679
+Number of vertices (n): 5678
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1              0           4569
+Number of lines with value=1              0           4568
 Number of lines with value#1              0            458
 ----------------------------------------------------------
-Total number of lines                     0           5027
+Total number of lines                     0           5026
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
-Density1 [loops allowed]    = 0.00031174
-Density2 [no loops allowed] = 0.00031180
-Average Degree = 1.77038211
+Density1 [loops allowed]    = 0.00031179
+Density2 [no loops allowed] = 0.00031184
+Average Degree = 1.77034167
 ````  
 
-Saved as CoS_1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+Saved as CoSS_1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 Line values:  
 ````
-Network - Info - Lone values - #17
+Network - Info - Line values - #17
 ````  
 
 ````
 ==============================================================================
-121. CoS_1992-2024 (5679)
+142. CoSS_1992-2024 (5678)
 ==============================================================================
 Lowest value of line:               1.00000000
 Highest value of line:             17.00000000
 
          Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
 ---------------------------------------------------------------------------------------------------
- (                       ...                1.0000]         4569     90.8892         4569   90.8892
- (                1.0000 ...                2.0000]          326      6.4850         4895   97.3742
- (                2.0000 ...                3.0000]           61      1.2134         4956   98.5876
- (                3.0000 ...                4.0000]           32      0.6366         4988   99.2242
- (                4.0000 ...                5.0000]           22      0.4376         5010   99.6618
- (                5.0000 ...                6.0000]            5      0.0995         5015   99.7613
- (                6.0000 ...                7.0000]            3      0.0597         5018   99.8210
- (                7.0000 ...                8.0000]            4      0.0796         5022   99.9005
- (                8.0000 ...                9.0000]            0      0.0000         5022   99.9005
- (                9.0000 ...               10.0000]            1      0.0199         5023   99.9204
- (               10.0000 ...               11.0000]            2      0.0398         5025   99.9602
- (               11.0000 ...               12.0000]            0      0.0000         5025   99.9602
- (               12.0000 ...               13.0000]            1      0.0199         5026   99.9801
- (               13.0000 ...               14.0000]            0      0.0000         5026   99.9801
- (               14.0000 ...               15.0000]            0      0.0000         5026   99.9801
- (               15.0000 ...               16.0000]            0      0.0000         5026   99.9801
- (               16.0000 ...               17.0000]            1      0.0199         5027  100.0000
+ (                       ...                1.0000]         4568     90.8874         4568   90.8874
+ (                1.0000 ...                2.0000]          326      6.4863         4894   97.3737
+ (                2.0000 ...                3.0000]           61      1.2137         4955   98.5873
+ (                3.0000 ...                4.0000]           32      0.6367         4987   99.2240
+ (                4.0000 ...                5.0000]           22      0.4377         5009   99.6618
+ (                5.0000 ...                6.0000]            5      0.0995         5014   99.7612
+ (                6.0000 ...                7.0000]            3      0.0597         5017   99.8209
+ (                7.0000 ...                8.0000]            3      0.0597         5020   99.8806
+ (                8.0000 ...                9.0000]            1      0.0199         5021   99.9005
+ (                9.0000 ...               10.0000]            1      0.0199         5022   99.9204
+ (               10.0000 ...               11.0000]            2      0.0398         5024   99.9602
+ (               11.0000 ...               12.0000]            0      0.0000         5024   99.9602
+ (               12.0000 ...               13.0000]            1      0.0199         5025   99.9801
+ (               13.0000 ...               14.0000]            0      0.0000         5025   99.9801
+ (               14.0000 ...               15.0000]            0      0.0000         5025   99.9801
+ (               15.0000 ...               16.0000]            0      0.0000         5025   99.9801
+ (               16.0000 ...               17.0000]            1      0.0199         5026  100.0000
 ---------------------------------------------------------------------------------------------------
-  Total                                                     5027    100.0000
+  Total                                                     5026    100.0000
 ````
 
 Maximum is 17 publications with each other.
@@ -1330,10 +1332,10 @@ Network - Create Partition - Degree - All
 ````  
 
 ```` 
-=============================================================================
-351. All Degree Partition of N121 (5679)
 ==============================================================================
-Dimension: 5679
+368. All Degree Partition of N142 (5678)
+==============================================================================
+Dimension: 5678
 The lowest value:   0
 The highest value: 33
 
@@ -1341,38 +1343,38 @@ Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         0      1827   32.1712      1827   32.1712 ##YANITSKY_O
-         1      1503   26.4659      3330   58.6371 GRIGORIE_E
-         2       997   17.5559      4327   76.1930 #BEREZINA_E
-         3       599   10.5476      4926   86.7406 #BELYAEVA_L
-         4       293    5.1594      5219   91.9000 #OBRIEN_D
-         5       124    2.1835      5343   94.0835 #ASCHEULO_N
-         6       105    1.8489      5448   95.9324 #IGITKHAN_E
-         7        83    1.4615      5531   97.3939 #OMELCHEN_E
-         8        29    0.5107      5560   97.9046 #USTYUZHA_V
-         9        32    0.5635      5592   98.4680 #EFENDIEV_A
-        10        16    0.2817      5608   98.7498 #VASILYEV_I
-        11        13    0.2289      5621   98.9787 #ZVONOVSK_V
-        12         8    0.1409      5629   99.1196 SOROKIN_P
-        13         8    0.1409      5637   99.2604 LARINA_T
-        14        20    0.3522      5657   99.6126 #ZARUBINA_N
-        15         2    0.0352      5659   99.6478 SIMONOVA_O
-        16         3    0.0528      5662   99.7007 DEVIATKO_I
-        17         2    0.0352      5664   99.7359 TIKHONOV_A
-        18         1    0.0176      5665   99.7535 GOLENKOV_Z
-        19         1    0.0176      5666   99.7711 IVANOV_D
-        20         5    0.0880      5671   99.8591 #TROTSUK_I
-        21         2    0.0352      5673   99.8943 GASPARIS_A
-        24         1    0.0176      5674   99.9120 PUZANOVA_Z
-        25         1    0.0176      5675   99.9296 CHERNYSH_M
-        26         1    0.0176      5676   99.9472 TITARENK_L
-        27         1    0.0176      5677   99.9648 KOROTAYE_A
-        28         1    0.0176      5678   99.9824 POKROVSK_N
-        33         1    0.0176      5679  100.0000 TOSHCHEN_Z
+         0      1827   32.1768      1827   32.1768 ##YANITSKY_O
+         1      1502   26.4530      3329   58.6298 GRIGORIE_E
+         2       997   17.5590      4326   76.1888 #BEREZINA_E
+         3       599   10.5495      4925   86.7383 #BELYAEVA_L
+         4       293    5.1603      5218   91.8986 #OBRIEN_D
+         5       124    2.1839      5342   94.0824 #ASCHEULO_N
+         6       105    1.8492      5447   95.9317 #IGITKHAN_E
+         7        83    1.4618      5530   97.3934 #OMELCHEN_E
+         8        30    0.5284      5560   97.9218 #USTYUZHA_V
+         9        31    0.5460      5591   98.4678 VASILIEV_E
+        10        16    0.2818      5607   98.7496 #VASILYEV_I
+        11        13    0.2290      5620   98.9785 #ZVONOVSK_V
+        12         8    0.1409      5628   99.1194 SOROKIN_P
+        13         8    0.1409      5636   99.2603 #BALABANO_E
+        14        20    0.3522      5656   99.6125 #ZARUBINA_N
+        15         2    0.0352      5658   99.6478 SIMONOVA_O
+        16         3    0.0528      5661   99.7006 DEVIATKO_I
+        17         2    0.0352      5663   99.7358 TIKHONOV_A
+        18         1    0.0176      5664   99.7534 GOLENKOV_Z
+        19         1    0.0176      5665   99.7710 IVANOV_D
+        20         5    0.0881      5670   99.8591 #TROTSUK_I
+        21         2    0.0352      5672   99.8943 GASPARIS_A
+        24         1    0.0176      5673   99.9119 PUZANOVA_Z
+        25         1    0.0176      5674   99.9296 CHERNYSH_M
+        26         1    0.0176      5675   99.9472 TITARENK_L
+        27         1    0.0176      5676   99.9648 KOROTAYE_A
+        28         1    0.0176      5677   99.9824 POKROVSK_N
+        33         1    0.0176      5678  100.0000 TOSHCHEN_Z
  ----------------------------------------------------------------
-       Sum      5679  100.0000
+       Sum      5678  100.0000
 ````  
-32% authors have no co-authors. 26%, 18% and 11% have 1, 2, and 3 collaborators. Partition saved as CollaboratorsS_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+32% authors have no co-authors. 26%, 18% and 11% have 1, 2, and 3 collaborators. Partition saved as CollaboratorsSS_1992-2024.clu here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
 
 ### Line cut
 Line cut + deleting isolates
@@ -1387,9 +1389,9 @@ Network - Create Partition - Degree - All [look at partition, see cluster 0]
 ````  
 ````
 ==============================================================================
-352. All Degree Partition of N122 (5679)
+369. All Degree Partition of N143 (5678)
 ==============================================================================
-Dimension: 5679
+Dimension: 5678
 The lowest value:  0
 The highest value: 7
 
@@ -1397,30 +1399,30 @@ The highest clusters values:
 
       Rank    Vertex   Cluster     Id
 -------------------------------------
-         1       498         7     NARBUT_N
-         2       106         7     KOROTAYE_A
-         3        92         5     GASPARIS_A
-         4        21         4     #KRUKHMAL_O
-         5       327         4     PUZANOVA_Z
-         6       593         4     SAVINA_N
-         7       592         4     ALESHKOV_I
-         8        31         3     #EFENDIEV_A
-         9        30         3     #TROTSUK_I
-        10      1525         3     YUDINA_T
+         1       499         7     NARBUT_N
+         2       107         7     KOROTAYE_A
+         3        93         5     GASPARIS_A
+         4        22         4     #KRUKHMAL_O
+         5       328         4     PUZANOVA_Z
+         6       594         4     SAVINA_N
+         7       593         4     ALESHKOV_I
+         8        31         3     #TROTSUK_I
+         9      1525         3     YUDINA_T
+        10       720         3     SMAL_A
 
 Frequency distribution of cluster values:
 
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
-         0      5493   96.7248      5493   96.7248 #ASCHEULO_N
-         1       137    2.4124      5630   99.1372 #OBRIEN_D
-         2        34    0.5987      5664   99.7359 #MAZAYEV_Y
-         3         8    0.1409      5672   99.8767 #TROTSUK_I
-         4         4    0.0704      5676   99.9472 #KRUKHMAL_O
-         5         1    0.0176      5677   99.9648 GASPARIS_A
-         7         2    0.0352      5679  100.0000 KOROTAYE_A
+         0      5492   96.7242      5492   96.7242 #ASCHEULO_N
+         1       137    2.4128      5629   99.1370 #OBRIEN_D
+         2        34    0.5988      5663   99.7358 #BALABANO_E
+         3         8    0.1409      5671   99.8767 #TROTSUK_I
+         4         4    0.0704      5675   99.9472 #KRUKHMAL_O
+         5         1    0.0176      5676   99.9648 GASPARIS_A
+         7         2    0.0352      5678  100.0000 KOROTAYE_A
  ----------------------------------------------------------------
-       Sum      5679  100.0000
+       Sum      5678  100.0000
 ````  
 
 ````
@@ -1432,7 +1434,7 @@ Info on network without isolates:
 
 ````
 ==============================================================================
-123. Extracting N122 according to C352 [1-*] (186)
+144. Extracting N143 according to C369 [1-*] (186)
 ==============================================================================
 Number of vertices (n): 186
 ----------------------------------------------------------
@@ -1454,7 +1456,7 @@ Average Degree = 1.41935484
 
 ```` 
 ==============================================================================
-354. Canonized [Decreasing frequencies] C353 (186)
+371. Canonized [Decreasing frequencies] C370 (186)
 ==============================================================================
 Dimension: 186
 The lowest value:  1
@@ -1465,42 +1467,366 @@ Frequency distribution of cluster values:
    Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
  ----------------------------------------------------------------
          1       137   73.6559       137   73.6559 #OBRIEN_D
-         2        34   18.2796       171   91.9355 #MAZAYEV_Y
+         2        34   18.2796       171   91.9355 #BALABANO_E
          3         8    4.3011       179   96.2366 #TROTSUK_I
          4         4    2.1505       183   98.3871 #KRUKHMAL_O
          5         2    1.0753       185   99.4624 KOROTAYE_A
          6         1    0.5376       186  100.0000 GASPARIS_A
  ----------------------------------------------------------------
        Sum       186  100.0000
-
 ````   
 The brief picture is:  
-![2025-05-08_20-18-49](https://github.com/user-attachments/assets/bac8dfd0-8825-4316-894d-773d95ea2263)
-
-
-Saved the groups having at least 3 works written together: CoS_cut_3pub.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+![2025-05-09_18-44-09](https://github.com/user-attachments/assets/7539d61b-2309-433b-a451-b20f5af90590)
 
 
 
+Saved the groups having at least 3 works written together: CoSS_cut_3pub.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+
+
+## Cn - 2nd network of collaboration
+
+In this network, we can measure the level of collaborativenness for top-authors according to the number of works.
+
+[Pajek's macros for analysis of bibliographic networks](https://github.com/bavla/biblio/wiki/macros)
+
+Open network WArnsSS_1992-2024.net and play macro norm2.mcr  
+
+```` 
+==============================================================================
+Info on 2-Mode Network 145. Rows of N138 "multiplied" by V149 (12758)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 12758
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           4694              0
+Number of lines with value#1           6041              0
+----------------------------------------------------------
+Total number of lines                 10735              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=7080, Cols=5678
+Density [2-Mode] = 0.00026704
+Average Degree = 1.68286565
+```` 
+
+````
+Choose WArnsSS_1992-2024.net as first
+Network - 2-Mode Network - Transpose 2-Mode  
+Choose Transposed Network WArnsSS as 1st netw -- Normalized Network N as 2nd netw (by norm2.mcr)
+Networks - Multiply Networks - Cn.net
+````  
+
+````
+==============================================================================
+147. Multiplying N146 * N145 [1-Mode] (5678)
+==============================================================================
+Number of vertices (n): 5678
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1           1712              0
+Number of lines with value#1          14018              0
+----------------------------------------------------------
+Total number of lines                 15730              0
+----------------------------------------------------------
+Number of loops                        5678              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.00048791
+Average Degree = 5.54068334
+````
+
+### Total Contribution
+Total contribution (in sense of fractional approach): move the diagonal of Cn to a vector (get loops)
+
+````
+Network - Create Vector - Get loops  
+==============================================================================
+150. Loops from N147 (5678)
+==============================================================================
+Dimension: 5678
+The lowest value:                         0.0667
+The highest value:                       38.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1       560                     38.0000   KRAVCHEN_S
+         2        31                     37.0000   #TROTSUK_I
+         3        11                     33.0000   ##YANITSKY_O
+         4       174                     32.2317   TOSHCHEN_Z
+         5       233                     24.1548   ROMANOVS_N
+         6       432                     23.6667   LAPIN_N
+         7        36                     22.1667   ZBOROVSK_G
+         8       565                     22.0000   OBRAZTSO_I
+         9       266                     21.9762   LEVASHOV_V
+        10       173                     21.6667   TIKHONOV_N
+--------------------------------------------------------
+Sum (all values):                      7080.0000
+````  
+
+### Self-sufficiency
+Self-sufficiency = total contribution / indegree (author`s N of works).
+
+````
+select the WArnsSS_1992-2024.net 
+-- Network/Create Vector/Centrality/Degree/Input
+-- Network/2-Mode Network/Partition into 2 Modes
+select the 2-Mode partition
+-- Operations /Vector+Partition/Extract SubVector [2]
+-- File/Vector/Change Label [author's total N of works]
+select the Total contribution vector as First
+select the author's total N of works vector as Second
+-- Vectors/Divide (First/Second)
+-- File/Vector/Change Label [self-sufficiency]  
+````  
+
+````
+==============================================================================
+153. Self-sufficiency SS (5678)
+==============================================================================
+Dimension: 5678
+The lowest value:                         0.0667
+The highest value:                        1.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      2047                      1.0000
+         2      2045                      1.0000
+         3      4091                      1.0000
+         4      4088                      1.0000
+         5      2043                      1.0000
+         6      4087                      1.0000
+         7      2042                      1.0000
+         8      4085                      1.0000
+         9      4084                      1.0000
+        10      4083                      1.0000
+--------------------------------------------------------
+Sum (all values):                      3533.7948
+
+Arithmetic mean:                          0.6224
+Median:                                   0.5000
+Standard deviation:                       0.2984
+ 2.5% Quantile:                           0.1667
+ 5.0% Quantile:                           0.2000
+95.0% Quantile:                           1.0000
+97.5% Quantile:                           1.0000
+````  
+
+### Collaborativeness
+
+````
+**collaborativeness** = 1 - self-sufficiency
+select the Collaboration Cn network
+-- Vector/Create Constant Vector [OK]     
+   Constant [1.0000] vector (5678) - 1.0000   
+select the self-sufficiency vector as Second
+-- Vectors/Subtract (First-Second) (1 - self-suff. = collaborativeness]
+-- File/Vector/Change Label [collaborativeness]
+````  
+
+````
+==============================================================================
+155. Collaborativeness SS (5678)
+==============================================================================
+Dimension: 5678
+The lowest value:                         0.0000
+The highest value:                        0.9333
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      1492                      0.9333   BATKHINA_A
+         2      5660                      0.9333   MIJTS_E
+         3      5659                      0.9333   ZAHAJ_S
+         4      5658                      0.9333   PRANICEV_D
+         5      5657                      0.9333   RUTENFRA_M
+         6      5656                      0.9333   STATOVCI_A
+         7      5655                      0.9333   UKA_F
+         8      5654                      0.9333   PAPAGEOR_P
+         9      5653                      0.9333   HAMZALLA_O
+        10      5652                      0.9333   AKSOZ-EF_I
+--------------------------------------------------------
+Sum (all values):                      2144.2052
+
+Arithmetic mean:                          0.3776
+Median:                                   0.5000
+Standard deviation:                       0.2984
+ 2.5% Quantile:                           0.0000
+ 5.0% Quantile:                           0.0000
+95.0% Quantile:                           0.8000
+97.5% Quantile:                           0.8333
+````  
+### Ordering
+**Ordering**
+````
+Order by Total contribution:
+-- select the Total contribution vector
+-- Vector/Make Permutation - те, у кого больше, оказались с самыми высокими значениями permutation, поэтому: 
+-- Permutation/Mirror Permutation - сделали их на первых местах 1-2-3... 
+-- Operations/Network+Permutation/Reorder Network - по этому permutation изменили порядок сети 
+-- File/Network/Change Label: Reordered Collaboration 2 [Cn]]
+-- Operations/Vector+Permutation/Reorder Vector - изменили порядок вектора total contribution 
+-- File/Vector/Change Label [Ordered self|total-contribution]
+...
+select the author's total N of works
+Operations/Vector+Permutation/Reorder Vector - то же самое с вектором  author's total N of works 
+File/Vector/Change Label [Ordered author's total N of works]
+...
+select the collaborativeness vector 
+Operations/Vector+Permutation/Reorder Vector
+File/Vector/Change Label [Ordered collaborativness]
+...
+the result is a table of 
+- ordered self contribution 
+- ordered total N of works 
+- ordered collaborativeness
+Save them as vectors 
+Save the reordered network    
+Insert into Excel
+The table Cn2 SS- ordered results.xlsx is saved here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024
+````  
+
+## Ct' collaboration network
+Strict collaboration (Newman).
+
+````  
+select/read network WArnsS_1992-2024.net  
+Play macro2.mcr 
+-- Normalized netw N (macro2.mcr) - Transpose - > Transposed norm netw N - as 1st network 
+-- Normalized 2-mode netw N' (macro2p.mcr) - as 2nd network    
+Multiply 
+Remove loops
+Arcs -> Edges - Bidirectional only - SUM values Получаем сеть Ct'.net  
+````  
+````
+==============================================================================
+154. Ct' SS (5678)
+==============================================================================
+Number of vertices (n): 5678
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0           1123
+Number of lines with value#1              0           3903
+----------------------------------------------------------
+Total number of lines                     0           5026
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.00031179
+Density2 [no loops allowed] = 0.00031184
+Average Degree = 1.77034167
+````
+
+### Islands  
+
+````
+Network - Create Partition - Islands - Generate Networks with Islands [нужно нажать эту опцию]
+Network - Create Partition - Islands - Line Weights [указать минимальный и максимальный размеры подгрупп; 5:200]  
+````  
+167 islands, 69% don't make up any clusters.
+````
+==============================================================================
+377. Canonized [Decreasing frequencies] C376 (5678)
+==============================================================================
+Dimension: 5678
+The lowest value:    0
+The highest value: 167
+
+The highest clusters values: 
+
+      Rank    Vertex   Cluster     Id
+-------------------------------------
+         1      5324       167     SAZONOVA_P
+         2      4943       167     TOTSKAYA_Y
+         3      4942       167     GAJFULLI_M
+         4      4941       167     MARTYNOV_S
+         5       297       167     DMITRIEV_Y
+         6      3897       166     AKULICH_M
+         7      3749       166     MAKSIMOV_S
+         8      4958       166     GOLOVANO_Y
+         9      4582       166     PIT_V
+        10      4376       166     BATYREVA_M
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0      3895   68.5981      3895   68.5981 #BELYAEVA_L
+         1       156    2.7474      4051   71.3455 #BALABANO_E
+         2       106    1.8669      4157   73.2124 #OBRIEN_D
+         3        64    1.1272      4221   74.3396 #MAZAYEV_Y
+         4        35    0.6164      4256   74.9560 ZBOROVSK_G
+         5        32    0.5636      4288   75.5195 ZHALSANO_V
+         6        32    0.5636      4320   76.0831 GIMPELSO_V
+         7        30    0.5284      4350   76.6115 DENISENK_M
+         8        29    0.5107      4379   77.1222 KOVALENK_S
+         9        27    0.4755      4406   77.5977 #VASILEV_A
+        10        23    0.4051      4429   78.0028 SOBOTKA_T
+````  
+
+
+````
+Operations - Network + Partition - Extract - SubNetwork Induced by Union of Selected Clusters [island number]    
+````  
+Island 1:
+
+![2025-05-09_19-33-50](https://github.com/user-attachments/assets/00d24e52-84ea-4a98-9713-764a7ef0b63a)  
+
+
+Island 2:  
+![2025-05-09_19-38-44](https://github.com/user-attachments/assets/e6869fcf-c855-4027-82ec-79b7b28a255a)  
+
+
+Island 3:  
+![2025-05-09_19-41-09](https://github.com/user-attachments/assets/aafae66e-d02d-4a6f-ba3c-320146e8c8b8)  
 
 
 
+### Weak component  
+````
+Network - Create partition - Components - Weak [min 2]
+Operations - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1-*]
+Partition - Canonical Partition - Decreasing frequencies  
+````  
 
+Number of components: 872   
+Size of the largest component: 733 vertices (12.909%).
 
+==============================================================================
+383. Canonized [Decreasing frequencies] C382 (3851)
+==============================================================================
+Dimension: 3851
+The lowest value:    1
+The highest value: 872
 
+Frequency distribution of cluster values:
 
-
-
-
-
-
-
-
-
-
-
-
-
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       733   19.0340       733   19.0340 #BALABANO_E
+         2        64    1.6619       797   20.6959 #MAZAYEV_Y
+         3        35    0.9089       832   21.6048 ZBOROVSK_G
+         4        32    0.8310       864   22.4357 GIMPELSO_V
+         5        32    0.8310       896   23.2667 ZHALSANO_V
+         6        29    0.7531       925   24.0197 KOVALENK_S
+         7        23    0.5972       948   24.6170 SOBOTKA_T
+         8        23    0.5972       971   25.2142 IARSKAIA_E
+         9        20    0.5193       991   25.7336 ARUTYUNO_E
+        10        19    0.4934      1010   26.2270 DOROFEEV_Z
 
 
 
