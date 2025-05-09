@@ -961,128 +961,6 @@ Frequency distribution of cluster values:
 Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
 
 
-# Ct with additional shrink of authors  
-
-BALABANO_S, BALABANO_A, BALABANO_E seem to be different people. I didn't find BALABANO_G in "Titles".  
-EFENDIEV_A (141), EFFENDIY_A (3540), EFFENDIE_A (4273) seem to be one person EFENDIEV_A  
-TOTSUK_I (4590), TROTSUK_I (94) seem to be one person TROTSUK_I    
-OSADCHAY_G (66), OSSADCHA_G (3847) seem to be one person OSADCHAY_G    
-
-
-````
-==============================================================================
-Info on 2-Mode Network 74. WArns_1992-2024_new (12795)
-==============================================================================
-2-Mode Network.
-Number of vertices (n): 12795
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Total number of lines                 10735              0
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
-
-2-Mode Network: Rows=7080, Cols=5715
-Density [2-Mode] = 0.00026531
-Average Degree = 1.67799922
-````  
-Saved as WArns_1992-2024_new.net  here: https://disk.yandex.ru/client/disk/ANR-Lab%20General/Projects/WoS%20Russian%20Science/WoS%20Russia/Subsets/Preprocessing%20for%20Pajek/Soc_1992-2024  
-
-Normalized Ct new:  
-````
-==============================================================================
-80. Ct new (5715)
-==============================================================================
-Number of vertices (n): 5715
-----------------------------------------------------------
-                                       Arcs          Edges
-----------------------------------------------------------
-Number of lines with value=1              0           1128
-Number of lines with value#1              0           3914
-----------------------------------------------------------
-Total number of lines                     0           5042
-----------------------------------------------------------
-Number of loops                           0              0
-Number of multiple lines                  0              0
-----------------------------------------------------------
-
-Density1 [loops allowed]    = 0.00030875
-Density2 [no loops allowed] = 0.00030880
-Average Degree = 1.76447944
-````  
-
-Islands  
-```` 
-==============================================================================
-165. Canonized [Decreasing frequencies] C164 (5715)
-==============================================================================
-Dimension: 5715
-The lowest value:    0
-The highest value: 170
-
-Frequency distribution of cluster values:
-
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         0      3912   68.4514      3912   68.4514 #YANITSKY_O
-         1       148    2.5897      4060   71.0411 #EFENDIEV_A
-         2       108    1.8898      4168   72.9309 #TROTSUK_I
-         3        65    1.1374      4233   74.0682 #OSADCHAY_G
-         4        35    0.6124      4268   74.6807 ZBOROVSK_G
-         5        32    0.5599      4300   75.2406 GIMPELSO_V
-         6        32    0.5599      4332   75.8005 ZHALSANO_V
-         7        30    0.5249      4362   76.3255 DENISENK_M
-         8        29    0.5074      4391   76.8329 KOVALENK_S
-         9        28    0.4899      4419   77.3228 USTYUZHA_V
-        10        23    0.4024      4442   77.7253 IARSKAIA_E
-````   
-Island 1:  
-
-![2025-05-07_11-32-13](https://github.com/user-attachments/assets/c68ddd22-f55a-4e87-bd2f-1b30eda45d3e)  
-
-Island 2:  
-![2025-05-07_11-34-58](https://github.com/user-attachments/assets/40427a3a-87aa-45a3-9f3a-75995ac8a81d)
-
-Island 3:  
-![2025-05-07_11-40-51](https://github.com/user-attachments/assets/448a5c6d-dd5e-440b-ae9a-d5471ea16cf1)
-
-Weak component  
-
-````
-==============================================================================
-Weak Components
-==============================================================================
- Working...
- Number of components: 884
- Size of the largest component: 714 vertices (12.493%).
- Time spent:  0:00:00
-````
-````
-==============================================================================
-171. Canonized [Decreasing frequencies] C170 (3878)
-==============================================================================
-Dimension: 3878
-The lowest value:    1
-The highest value: 884
-
-Frequency distribution of cluster values:
-
-   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
- ----------------------------------------------------------------
-         1       714   18.4116       714   18.4116 #TROTSUK_I
-         2        65    1.6761       779   20.0877 #OSADCHAY_G
-         3        35    0.9025       814   20.9902 ZBOROVSK_G
-         4        32    0.8252       846   21.8154 ZHALSANO_V
-         5        32    0.8252       878   22.6405 GIMPELSO_V
-         6        29    0.7478       907   23.3883 KOVALENK_S
-         7        23    0.5931       930   23.9814 SOBOTKA_T
-         8        23    0.5931       953   24.5745 IARSKAIA_E
-         9        20    0.5157       973   25.0903 ARUTYUNO_E
-        10        19    0.4899       992   25.5802 DOROFEEV_Z
-````  
-
 # Networks with additional shrink of authors  
 
 I looked at the islands, productive authors, collabirativeness top and self-sufficiency top to identify authors to shrink.  
@@ -1146,7 +1024,7 @@ I looked at the islands, productive authors, collabirativeness top and self-suff
 
 * 1675 ASCHEULO_N, 4821 ASHEULOV_N
 
-* Additional name:  
+Additional name:  
 * 2356 IGITKHAN_E, 3850 IGITKHAN_Y
 
 * 2535 O&#39;BRIEN_D, 2531 OBRIEN_D 
