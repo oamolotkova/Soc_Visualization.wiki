@@ -87,6 +87,10 @@ Productive journals:
 
 ![2025-04-25_16-46-53](https://github.com/user-attachments/assets/f9956a6e-7221-411f-9c28-da1e4fbaef09)  
 
+We have 6 Russian and 132 foreign journals. Russian-foreign journal dynamics:  
+
+![Journal_DYNAMIC_plot_VKR](https://github.com/user-attachments/assets/60d5235e-8f61-40d0-b10c-c519222f4fa5)
+
 
 Percent of publications by authors' number:  
 ![AUTHORS_plot_clean](https://github.com/user-attachments/assets/1e02579b-0ec7-48ef-b84b-1a55e7aa24b2)
