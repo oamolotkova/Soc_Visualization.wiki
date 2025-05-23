@@ -1,5 +1,7 @@
-# Main component of Ct' network  
+# Blockmodeling 
+In this section, we would like to reduce the network to a part of the most collaborative coauthors, and make a blockmodeling procedure on it. 
 
+## Main component of Ct' network  
 We take the Ct' net and look at it main component (larger than 2):  
 
 ````
@@ -36,7 +38,7 @@ Size of the largest component: 733 vertices (12.909%).
 ````
 Operations - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1]  
 ````  
-
+We extract the subnetwork -- the largest component of 733 nodes:    
 ````
 ==============================================================================
 162. Extracting N154 according to C389 [1] (733)
@@ -59,34 +61,14 @@ Density2 [no loops allowed] = 0.00559494
 Average Degree = 4.09549795
 ````  
 
-Distribution of Distances* – Compute distribution of lengths of the
-shortest paths and average path length among all reachable pairs of
-vertices in network. Take all vertices as starting points.    
-
-````
-Network - Create vector - Distribution of distances 
-````  
-
-````
-==============================================================================
-Distribution of Distances
-==============================================================================
- Working...
- Number of unreachable pairs: 0
- Average distance among reachable pairs: 10.26311
- The most distant vertices: ZLOTKOVS_V (337) and BARMINA_A (583). Distance is 25.
- Time spent:  0:00:00
-````  
-
-
-Reduce according to ps-cores
-Number of neighbours: ps-cores - the criterion is the sum of the weights  
-
+## Reduction according to PS-cores  
+Reduce obtained network according to **ps-cores**
+Number of neighbors: ps-cores - the criterion is the sum of the weights. 
 ````
 Network - Create Vector - Generalized core - Sum - All
 Vector - Info - Look at the distribution of line weights - Choose how to cut  
 ````
-
+The result: 
 ````
 ==============================================================================
 176. All Sum Pcore of N163 (733)
@@ -140,6 +122,6 @@ Standard deviation:                       1.0570
 ------------------------------------------------------------------------------------------------
   Total                                                    733    100.0000
 ````  
-
+After making some tests, we decided to choose a threshold 
 
 
