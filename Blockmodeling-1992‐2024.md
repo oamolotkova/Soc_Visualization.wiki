@@ -165,11 +165,10 @@ wMin = -4.51086
 wMax = 2.45674 
 w' = 1 + 9*(w + 4.51086)/(2.45674 + 4.51086) (through Transform — Line Values — Add Constant / Divide by / Multiply by ) 
 ```
-Now the values are in range [1, 9.9999]. 
-We used this transformed network weighted values for new visualize matrix based on the previous partition and permutation which we got previously: 
-(!) The process of weights transformation was used for visualization only. 
-![image](https://github.com/user-attachments/assets/fb9e1350-1805-4f4a-b8db-5657ba750d17)
-
+Now the values are in range [1, 9.9999].        
+We used this transformed network weighted values for new visualize matrix based on the previous partition and permutation which we got previously.     
+(!) The process of weights transformation was used for visualization only.       
+![image](https://github.com/user-attachments/assets/fb9e1350-1805-4f4a-b8db-5657ba750d17)      
 
 ## Reduction by 3-rings 
 
