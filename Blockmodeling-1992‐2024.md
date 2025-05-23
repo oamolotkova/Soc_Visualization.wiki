@@ -1,4 +1,4 @@
-# Blockmodeling 
+# Network Reduction and Blockmodeling 
 In this section, we would like to reduce the network to a part of the most collaborative coauthors, and make a blockmodeling procedure on it. 
 
 ## Main component of Ct' network  
@@ -32,9 +32,8 @@ Frequency distribution of cluster values:
          9        12    0.2113      2696   47.4815 #AVKSENTI_V
 ````   
 
-Number of components: 872
-Size of the largest component: 733 vertices (12.909%).
-
+Number of components: 872      
+Size of the largest component: 733 vertices (12.909%       
 ````
 Operations - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1]  
 ````  
@@ -60,10 +59,11 @@ Density1 [loops allowed]    = 0.00558731
 Density2 [no loops allowed] = 0.00559494
 Average Degree = 4.09549795
 ````  
+The `MainComp.net` network (733 nodes) is here.     
 
 ## Reduction according to PS-cores  
-Reduce obtained network according to **ps-cores**
-Number of neighbors: ps-cores - the criterion is the sum of the weights. 
+Reduce obtained network according to **ps-cores**.      
+Number of neighbors: ps-cores - the criterion is the sum of the weights.       
 ````
 Network - Create Vector - Generalized core - Sum - All
 Vector - Info - Look at the distribution of line weights - Choose how to cut  
@@ -122,6 +122,60 @@ Standard deviation:                       1.0570
 ------------------------------------------------------------------------------------------------
   Total                                                    733    100.0000
 ````  
-After making some tests, we decided to choose a threshold 
+I tested different thresholds for the network (main component):     
+* Anything around 0.9 - 0.9, 095, 0.99, 0.999, 0.9999 - leads to cluster 2, which has 417 nodes.    
+* Anything around 1 - 1, 1.01, 1.02 - leads to cluster 2, which has 151 nodes.     
+In the first case, the main component is 384 nodes and in the second case -- 151 nodes. We decided to go with the smaller one for BM (151 nodes).  
+The `PS_main.net` network (151 nodes) is here.     
+
+## Blockmodeling based on PS-cores  
+We used two options:    
+
+### No normalization of weights 
+Standard `PS_main.net` network, no normalization. We used dissimilarity d5, and got 3 clusters. 
+```
+Cluster/Create complete cluster
+Operations/Network+Cluster/Dissimilarity/d5
+```
+To make it clear, for the visualization the network was binarized (all line values were set to 1).     
+![Pic_D5_bin](https://github.com/user-attachments/assets/60e6e291-6997-46ed-be91-d52edf8dd59f)
+
+### Normalization of weights by Ln  
+I found out from Vlado that the link weights can be transformed by logarithm (transform - line values - ln).    
+```
+Network/Create new network/Transform/Line values/Ln 
+Cluster/Create complete cluster
+Operations/Network+Cluster/Dissimilarity/d5
+```
+Then we used dissimilarity d5, and got 4 clusters. We reordered two of them on the matrix (so that the density of clusters decreases).      
+On the picture below, some of the values (red ones) are negative.   
+![Pic_D5_Ln_reordered](https://github.com/user-attachments/assets/2c46c7aa-0d07-4100-83ab-c2c5422a48cb)
+
+We also created another matrix where the values are binarized.     
+![Pic_D5_Ln_bin](https://github.com/user-attachments/assets/aff36694-9799-4710-b57d-b28834efff98)
+
+In sense of the content, this second approach looks better. 
+
+### Normalization of weights w'
+We also got some comments from Vlado on the previous procedures, followed instructions and got the following: 
+```
+w' = 1 + 9*(w - wMin)/(wMax-wMin)
+wMin = -4.51086 
+wMax = 2.45674 
+w' = 1 + 9*(w + 4.51086)/(2.45674 + 4.51086) (through Transform — Line Values — Add Constant / Divide by / Multiply by ) 
+```
+Now the values are in range [1, 9.9999]. 
+We used this transformed network weighted values for new visualize matrix based on the previous partition and permutation which we got previously: 
+(!) The process of weights transformation was used for visualization only. 
+![image](https://github.com/user-attachments/assets/fb9e1350-1805-4f4a-b8db-5657ba750d17)
+
+
+## Reduction by 3-rings 
+
+## Blockmodeling based on 3-rings     
+
+ 
+
+
 
 
