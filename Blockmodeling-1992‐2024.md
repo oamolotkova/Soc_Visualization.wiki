@@ -124,7 +124,7 @@ Standard deviation:                       1.0570
 ````  
 I tested different thresholds for the network (main component):     
 * Anything around 0.9 - 0.9, 095, 0.99, 0.999, 0.9999 - leads to cluster 2, which has 417 nodes.    
-* Anything around 1 - 1, 1.01, 1.02 - leads to cluster 2, which has 151 nodes.       
+* Anything around 1 - 1, 1.01, 1.02 - leads to cluster 2, which has 184 nodes.       
 
 In the first case, the main component is 384 nodes and in the second case -- 151 nodes. We decided to go with the smaller one for BM (151 nodes).  
 The `PS_main.net` network (151 nodes) is here.     
