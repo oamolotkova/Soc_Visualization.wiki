@@ -963,6 +963,7 @@ Saved as Weak comp Ct 1992-2024.net here: https://disk.yandex.ru/client/disk/ANR
 
 # Networks with additional shrink of authors  
 
+We found out some problems with names of authors, now we need to fix it and do everything once again.
 I looked at the islands, productive authors, collabirativeness top and self-sufficiency top to identify authors to shrink.  
 
  
