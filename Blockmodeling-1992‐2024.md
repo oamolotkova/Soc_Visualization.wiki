@@ -2,12 +2,10 @@
 In this section, we would like to reduce the network to a part of the most collaborative coauthors, and make a blockmodeling procedure on it. 
 
 ## Main component of Ct' network  
-We take the Ct' net and look at it main component (larger than 2):  
-
+We take the `Ct'.net` and look at it main component (larger than 2):  
 ````
 Network - Create partition - Components - Weak [min 2]
 ````  
-
 ```` 
 ==============================================================================
 392. Weak Components of N154 [>=2] (5678, comp.=872)
@@ -31,23 +29,21 @@ Frequency distribution of cluster values:
          8        17    0.2994      2684   47.2702 #BEDNIY_B
          9        12    0.2113      2696   47.4815 #AVKSENTI_V
 ````   
-
 Number of components: 872      
-Size of the largest component: 733 vertices (12.909%       
+Size of the largest component: 733 vertices (12.909%)       
 ````
 Operations - Network + Partition - Extract - Subnetwork Induced by the Union of Selected Clusters [1]  
 ````  
 We extract the subnetwork -- the largest component of 733 nodes:    
 ````
-==============================================================================
-162. Extracting N154 according to C389 [1] (733)
+1. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Soc Collaboration WoS\N for Daria.net (733)
 ==============================================================================
 Number of vertices (n): 733
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Number of lines with value=1              0            233
-Number of lines with value#1              0           1268
+Number of lines with value=1              0            234
+Number of lines with value#1              0           1267
 ----------------------------------------------------------
 Total number of lines                     0           1501
 ----------------------------------------------------------
@@ -59,7 +55,21 @@ Density1 [loops allowed]    = 0.00558731
 Density2 [no loops allowed] = 0.00559494
 Average Degree = 4.09549795
 ````  
-The `MainComp.net` network (733 nodes) is here.     
+The `MainComp.net` network (733 nodes) is [here](https://raw.githubusercontent.com/oamolotkova/Soc_Visualization/refs/heads/main/MainComp.net).  
+Line weights:    
+```
+Lowest value of line:               0.00952381
+Highest value of line:             11.66666667
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0095]            0      0.0000            0    0.0000
+ (                0.0095 ...                3.8952]         1490     99.2672         1490   99.2672
+ (                3.8952 ...                7.7810]           10      0.6662         1500   99.9334
+ (                7.7810 ...               11.6667]            1      0.0666         1501  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                     1501    100.0000
+```   
 
 ## Reduction according to PS-cores  
 Reduce obtained network according to **ps-cores**.      
@@ -127,7 +137,7 @@ I tested different thresholds for the network (main component):
 * Anything around 1 - 1, 1.01, 1.02 - leads to cluster 2, which has 184 nodes.       
 
 In the first case, the main component is 384 nodes and in the second case -- 151 nodes. We decided to go with the smaller one for BM (151 nodes).  
-The `PS_main.net` network (151 nodes) is here.     
+The `PS_main.net` network (151 nodes) is [here](https://raw.githubusercontent.com/oamolotkova/Soc_Visualization/refs/heads/main/PS_main.net).     
 
 ## Blockmodeling based on PS-cores  
 We used 3 options:    
@@ -171,6 +181,107 @@ We used this transformed network weighted values for new visualize matrix based 
 ![image](https://github.com/user-attachments/assets/fb9e1350-1805-4f4a-b8db-5657ba750d17)      
 
 ## Reduction by 3-rings 
+This approach was proposed by Vlado: 
+```
+to use the triangular weights and determine the triangular components (nontrivial collaboration groups): remove links with triangular weight 0 and determine nontrivial connected components in remaining graph. An option would be also to combine the collaboration weights with triangular weights.
+```
+We took the network of 733 nodes (main component of `Ct'.net`) and determined the triangular components:   
+```
+Network/Create new network/with Ring counts/3-rings
+```
+These are the new line weights: 
+```
+16. Undirected 3-rings count of N1 (733)
+==============================================================================
+Lowest value of line:               0.00000000
+Highest value of line:             23.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0000]          250     16.6556          250   16.6556
+ (                0.0000 ...                1.0000]          354     23.5843          604   40.2398
+ (                1.0000 ...                2.0000]          276     18.3877          880   58.6276
+ (                2.0000 ...                3.0000]          151     10.0600         1031   68.6875
+ (                3.0000 ...                4.0000]           54      3.5976         1085   72.2851
+ (                4.0000 ...                5.0000]           50      3.3311         1135   75.6163
+ (                5.0000 ...                6.0000]           34      2.2652         1169   77.8814
+ (                6.0000 ...                7.0000]            1      0.0666         1170   77.9480
+ (                7.0000 ...                8.0000]            1      0.0666         1171   78.0147
+ (                8.0000 ...                9.0000]            1      0.0666         1172   78.0813
+ (                9.0000 ...               10.0000]           50      3.3311         1222   81.4124
+ (               10.0000 ...               11.0000]           79      5.2632         1301   86.6755
+ (               11.0000 ...               12.0000]           78      5.1965         1379   91.8721
+ (               12.0000 ...               13.0000]          109      7.2618         1488   99.1339
+ (               13.0000 ...               14.0000]            0      0.0000         1488   99.1339
+ (               14.0000 ...               15.0000]            1      0.0666         1489   99.2005
+ (               15.0000 ...               16.0000]            0      0.0000         1489   99.2005
+ (               16.0000 ...               17.0000]            0      0.0000         1489   99.2005
+ (               17.0000 ...               18.0000]            0      0.0000         1489   99.2005
+ (               18.0000 ...               19.0000]           10      0.6662         1499   99.8668
+ (               19.0000 ...               20.0000]            0      0.0000         1499   99.8668
+ (               20.0000 ...               21.0000]            1      0.0666         1500   99.9334
+ (               21.0000 ...               22.0000]            0      0.0000         1500   99.9334
+ (               22.0000 ...               23.0000]            1      0.0666         1501  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                     1501    100.0000
+```
+Then we removed links with triangular weight 0: 
+```
+Network - Transform - Remove - Lines with values - Lower than 1
+```
+In the obtained networks, the lines are in range [1, 23].      
+We remove isolated nodes: 
+```
+Network - Create partition - Degree - All 
+Operations - Network + Partition - Extract - Subnetwork induced by union of selected clusters [1-*] 
+```
+We get the network of `N_tw.net` 525 nodes ([here](https://raw.githubusercontent.com/oamolotkova/Soc_Visualization/refs/heads/main/N_tw.net)). 
+![image](https://github.com/user-attachments/assets/24c9fe24-4f87-4537-84eb-d946fb273d46)
+These are the sized of subgroups in this network: 
+```
+25. Canonized [Decreasing frequencies] C24 (525)
+==============================================================================
+Dimension: 525
+The lowest value:   1
+The highest value: 29
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1       234   44.5714       234   44.5714 #IGITKHAN_E
+         2       113   21.5238       347   66.0952 #BALABANO_E
+         3        20    3.8095       367   69.9048 #VASILYEV_I
+         4        19    3.6190       386   73.5238 SHARKOV_F
+         5        15    2.8571       401   76.3810 TROFIMOV_I
+         6        12    2.2857       413   78.6667 SHIPOVAL_L
+         7        11    2.0952       424   80.7619 KOZINA_I
+         8         9    1.7143       433   82.4762 FEDOROVA_A
+         9         7    1.3333       440   83.8095 IVANOV_V
+        10         7    1.3333       447   85.1429 #ABLAGEY_A
+        11         7    1.3333       454   86.4762 TUMANOV_S
+        12         6    1.1429       460   87.6190 ROMASHKI_G
+        13         5    0.9524       465   88.5714 ANIKIN_V
+        14         5    0.9524       470   89.5238 BELOKRYL_K
+        15         5    0.9524       475   90.4762 DEZHINA_I
+        16         5    0.9524       480   91.4286 #OBRIEN_D
+        17         5    0.9524       485   92.3810 XUE_R
+        18         4    0.7619       489   93.1429 GULINA_E
+        19         4    0.7619       493   93.9048 SHKARATA_O
+        20         4    0.7619       497   94.6667 VANKE_A
+        21         4    0.7619       501   95.4286 #RADAEV_V
+        22         3    0.5714       504   96.0000 #BARSOUKO_S
+        23         3    0.5714       507   96.5714 BORISOV_V
+        24         3    0.5714       510   97.1429 GAVRILIU_V
+        25         3    0.5714       513   97.7143 SHELDON_K
+        26         3    0.5714       516   98.2857 IVANOVA_M
+        27         3    0.5714       519   98.8571 DOLGOVA_E
+        28         3    0.5714       522   99.4286 BASARGIN_E
+        29         3    0.5714       525  100.0000 DZUTSEV_K
+ ----------------------------------------------------------------
+       Sum       525  100.0000
+```
+If we would like to make blockmodeling, should we extract the largest groups? 
 
 ## Blockmodeling based on 3-rings     
 
