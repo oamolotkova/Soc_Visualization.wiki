@@ -130,7 +130,7 @@ In the first case, the main component is 384 nodes and in the second case -- 151
 The `PS_main.net` network (151 nodes) is here.     
 
 ## Blockmodeling based on PS-cores  
-We used two options:    
+We used 3 options:    
 
 ### No normalization of weights 
 Standard `PS_main.net` network, no normalization. We used dissimilarity d5, and got 3 clusters. 
